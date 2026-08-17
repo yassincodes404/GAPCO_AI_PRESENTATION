@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الذكاء الاصطناعي في قطاع البترول — GUPCO</title>
+  <meta name="description" content="عرض تقديمي بسيط وعملي حول تطبيقات الذكاء الاصطناعي في قطاع البترول وتطبيقات جابكو في خليج السويس." />
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23071014'/><circle cx='50' cy='50' r='30' stroke='%2300d2e6' stroke-width='6' fill='none'/><polygon points='50,25 70,65 30,65' fill='%23f5a623'/></svg>" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="mode-deck">
+
+  <!-- Background Graphics -->
+  <div class="background-fx" aria-hidden="true">
+    <div class="grid-overlay"></div>
+    <div class="ambient-glow-1"></div>
+    <div class="ambient-glow-2"></div>
+  </div>
+
+  <!-- Top Technical Header -->
+  <header class="hud-header">
+    <div class="hud-brand">
+      <div class="hud-logo">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="12 2 2 7 12 12 22 7 12 2" />
+          <polyline points="2 17 12 22 22 17" />
+          <polyline points="2 12 12 17 22 12" />
+        </svg>
+        <span>PETRO<span class="cyan">AI</span> // <span class="amber">GUPCO</span></span>
+      </div>
+      <span class="hud-badge">عرض تقديمي 2026</span>
+    </div>
+
+    <div class="hud-center">
+      <div class="slide-title-indicator">
+        الشريحة <span class="active-num">01</span> / <span class="total-num">08</span>
+      </div>
+    </div>
+
+    <div class="hud-actions">
+      <!-- Voice TTS Button -->
+      <button class="hud-btn" id="hudVoiceBtn" title="قراءة الشرح صوتياً (V)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />
+        </svg>
+        <span>استمع للشرح</span>
+      </button>
+
+      <!-- Speaker Notes Button -->
+      <button class="hud-btn" id="notesToggleBtn" title="ملاحظات الإلقاء (P)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+          <polyline points="14 2 14 8 20 8" />
+          <line x1="16" y1="13" x2="8" y2="13" />
+          <line x1="16" y1="17" x2="8" y2="17" />
+        </svg>
+        <span>ملاحظات المتحدث</span>
+      </button>
+
+      <!-- Overview Grid Button -->
+      <button class="hud-btn" id="overviewToggleBtn" title="فهرس الشرائح (O)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="3" width="7" height="7" />
+          <rect x="14" y="3" width="7" height="7" />
+          <rect x="14" y="14" width="7" height="7" />
+          <rect x="3" y="14" width="7" height="7" />
+        </svg>
+        <span>الفهرس</span>
+      </button>
+
+      <!-- Mode Toggle Button -->
+      <button class="hud-btn" id="modeToggleBtn" title="نمط التمرير / الشرائح (M)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <span>عرض التمرير</span>
+      </button>
+
+      <!-- Fullscreen Button -->
+      <button class="hud-btn" id="fullscreenToggleBtn" title="ملء الشاشة (F)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Presentation Main Viewport -->
+  <main class="presentation-viewport" id="viewport">
+
+    <!-- ==================== SHARAIHA 01: INTRO (WITH HERO IMAGE) ==================== -->
+    <section class="slide active" data-slide="1" id="slide-1">
+      <div class="slide-header-meta">
+        <span class="slide-tag">المحور الأول</span>
+        <span style="font-size:13px; color:var(--text-muted);">المقدمة العامة</span>
+      </div>
+
+      <div class="grid-split-55-45">
+        <div>
+          <div class="hero-pill" style="margin-bottom:12px;">
+            <span>الذكاء الاصطناعي في قطاع البترول والغاز</span>
+          </div>
+
+          <h1 class="slide-headline" style="font-size:clamp(24px, 3.2vw, 40px); margin-bottom:12px;">
+            من كميات البيانات الضخمة<br />
+            <span style="color:var(--cyan-primary);">إلى قرارات تشغيلية أسرع وأدق</span>
+          </h1>
+
+          <p class="slide-subheadline" style="font-size:15.5px; line-height:1.6; margin-bottom:18px;">
+            قطاع البترول يعتمد على بيانات مستمرة من الآبار والمعدات والإنتاج. الهدف من استخدام الذكاء الاصطناعي هو مساعدة المهندس في اتخاذ أفضل قرار، وتحسين العمليات، وتقليل التكاليف.
+          </p>
+
+          <div class="hero-flow-bar">
+            <span class="flow-step">البيانات</span>
+            <span class="flow-arrow">&larr;</span>
+            <span class="flow-step" style="color:var(--cyan-primary);">الذكاء الاصطناعي</span>
+            <span class="flow-arrow">&larr;</span>
+            <span class="flow-step">الرؤى (Insights)</span>
+            <span class="flow-arrow">&larr;</span>
+            <span class="flow-step" style="color:var(--amber-primary);">قرار المهندس</span>
+          </div>
+
+          <div class="glass-panel" style="padding:12px 18px; border-right:4px solid var(--cyan-primary); background:rgba(0,210,230,0.06);">
+            <span style="font-size:14px; font-weight:700; color:var(--text-main);">
+              💡 المبدأ الأساسي: الـ AI أداة لدعم القرار ومساعدة الإنسان &mdash; وليس بديلاً عن المهندس.
+            </span>
+          </div>
+        </div>
+
+        <div class="slide-visual-card">
+          <img src="assets/images/hero_oilfield.jpg" alt="منشآت البترول والبيانات الذكية" loading="lazy" />
+          <div class="visual-overlay-badge">
+            <span class="visual-badge-title">المنشآت البترولية وتدفق البيانات</span>
+            <span class="visual-badge-tag">DATA TO DECISION</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SHARAIHA 02: COST & ECONOMICS (WITH IMAGE) ==================== -->
+    <section class="slide" data-slide="2" id="slide-2">
+      <div class="slide-header-meta">
+        <span class="slide-tag">المحور الثاني</span>
+        <span style="font-size:13px; color:var(--text-muted);">إدارة التكلفة والعائد</span>
+      </div>
+
+      <h2 class="slide-headline">
+        التكلفة العالية <span class="highlight-cyan">وازاي هنقللها لأن هدفنا في الآخر البزنس</span>
+      </h2>
+      <p class="slide-subheadline">
+        أي تكنولوجيا نستخدمها لازم تحقق قيمة اقتصادية واضحة: إما زيادة إنتاج، أو تقليل تكلفة، أو منع توقف وأعطال.
+      </p>
+
+      <div class="grid-split-55-45">
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div class="glass-panel feature-box danger">
+            <div class="feature-title" style="color:var(--danger);">المشكلة: الاستخدام غير المحسوب</div>
+            <p class="feature-desc">
+              استخدام الذكاء الاصطناعي بشكل مفرط بدون تحكم أو استخدام أكبر وأغلى Models في كل مهمة يؤدي إلى استنزاف الميزانية وتكاليف تشغيل غير مبررة.
+            </p>
+          </div>
+
+          <div class="glass-panel feature-box success">
+            <div class="feature-title" style="color:var(--success);">الحل: استخدام ذكي ومناسب للمشكلة</div>
+            <p class="feature-desc">
+              مش لازم نستخدم أغلى Model لكل مهمة. نستخدم Models صغيرة ومتخصصة في المهام البسيطة، ونوفر الموديلات الكبرى للمسائل المعقدة فقط.
+            </p>
+          </div>
+
+          <div class="glass-panel" style="padding:14px 18px; background:rgba(245,166,35,0.06); border-right:4px solid var(--amber-primary);">
+            <div style="font-family:var(--font-heading); font-size:15px; font-weight:800; color:var(--amber-primary); margin-bottom:4px;">
+              القاعدة الذهبية في البزنس
+            </div>
+            <p style="font-size:13.5px; color:var(--text-main);">
+              <strong>"القيمة المحققة للمشروع > تكلفة الذكاء الاصطناعي"</strong> &mdash; نحدد المشكلة، نقيس العائد، ثم نبدأ التطبيق.
+            </p>
+          </div>
+        </div>
+
+        <div class="slide-visual-card">
+          <img src="assets/images/ai_cost.jpg" alt="إدارة تكاليف وحوسبة الذكاء الاصطناعي" loading="lazy" />
+          <div class="visual-overlay-badge">
+            <span class="visual-badge-title">إدارة حوسبة وتكاليف الـ AI</span>
+            <span class="visual-badge-tag">COMPUTE ROI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SHARAIHA 03: GLOBAL APPLICATIONS (WITH IMAGE) ==================== -->
+    <section class="slide" data-slide="3" id="slide-3">
+      <div class="slide-header-meta">
+        <span class="slide-tag">المحور الثالث</span>
+        <span style="font-size:13px; color:var(--text-muted);">تجارب حقيقية</span>
+      </div>
+
+      <h2 class="slide-headline">
+        التطبيقات العملية <span class="highlight-cyan">في شركات البترول العالمية</span>
+      </h2>
+      <p class="slide-subheadline">
+        الذكاء الاصطناعي يُستخدم بالفعل في عمليات إنتاج واستكشاف حقيقية لدى كبرى الشركات العالمية.
+      </p>
+
+      <div class="grid-split-45-55">
+        <div class="slide-visual-card">
+          <img src="assets/images/shell_subsea.jpg" alt="تطبيقات الصيانة التنبؤية بالذكاء الاصطناعي" loading="lazy" />
+          <div class="visual-overlay-badge">
+            <span class="visual-badge-title">الصيانة التنبؤية للمعدات البحرية</span>
+            <span class="visual-badge-tag">PREDICTIVE AI</span>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <div class="glass-panel feature-box">
+            <div class="feature-title">Shell &mdash; التنبؤ بأعطال المضخات</div>
+            <p class="feature-desc">اكتشاف نمط مسبق في بيانات الاهتزاز والحرارة يظهر قبل حدوث أعطال المضخات بالمنصات البحرية.</p>
+          </div>
+
+          <div class="glass-panel feature-box amber">
+            <div class="feature-title">BP &mdash; تسريع تخطيط الآبار</div>
+            <p class="feature-desc">استخدام الذكاء الاصطناعي لاختبار ومحاكاة آلاف سيناريوهات حفر الآبار في وقت قياسي ومساعدة المهندس.</p>
+          </div>
+
+          <div class="glass-panel feature-box">
+            <div class="feature-title">Chevron &mdash; تحليل البيانات السيزمية</div>
+            <p class="feature-desc">مساعدة الجيولوجيين في قراءة ومقارنة تقارير الحفر والطبقات الأرضية بسرعة وكفاءة عالية.</p>
+          </div>
+
+          <div class="glass-panel feature-box amber">
+            <div class="feature-title">ADNOC &mdash; التحكم الذاتي في غاز الرفع</div>
+            <p class="feature-desc">تطبيق نظام RoboWell للتحكم الذاتي في حقن غاز الرفع بالآبار البحرية لتوفير استهلاك الغاز وزيادة الإنتاج.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SHARAIHA 04: GUPCO GULF OF SUEZ (WITH IMAGE) ==================== -->
+    <section class="slide" data-slide="4" id="slide-4">
+      <div class="slide-header-meta">
+        <span class="slide-tag">المحور الرابع</span>
+        <span style="font-size:13px; color:var(--text-muted);">الفصل المصري</span>
+      </div>
+
+      <h2 class="slide-headline">
+        التطبيق في مصر: <span class="highlight-amber">شركة جابكو (GUPCO) بخليج السويس</span>
+      </h2>
+      <p class="slide-subheadline">
+        خليج السويس يحتوي على أصول بحرية ناضجة، وتحديات حقيقية يمكن للذكاء الاصطناعي المساعدة في حلها.
+      </p>
+
+      <div class="grid-split-45-55">
+        <div class="slide-visual-card">
+          <img src="assets/images/gupco_offshore.jpg" alt="منصات شركة جابكو في خليج السويس" loading="lazy" />
+          <div class="visual-overlay-badge">
+            <span class="visual-badge-title">أصول شركة جابكو البحرية بخليج السويس</span>
+            <span class="visual-badge-tag">GUPCO MATURE ASSETS</span>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="glass-panel feature-box">
+            <div class="feature-title">١. سلامة الآبار (Well Integrity)</div>
+            <p class="feature-desc">تقييم ضغوط الآبار وتصنيف درجات خطورتها لتوجيه فرق الصيانة للأولوية القصوى.</p>
+          </div>
+
+          <div class="glass-panel feature-box amber">
+            <div class="feature-title">٢. تحسين الرفع بالغاز (Gas Lift)</div>
+            <p class="feature-desc">التوزيع الأمثل لكميات الغاز المحدودة بين الآبار للحصول على أعلى إنتاج زيت.</p>
+          </div>
+
+          <div class="glass-panel feature-box">
+            <div class="feature-title">٣. البنية التحتية المتقادمة</div>
+            <p class="feature-desc">الكشف المبكر عن تآكل الخطوط والأنابيب وتجنب التسريبات وحالات التوقف المفاجئ.</p>
+          </div>
+
+          <div class="glass-panel feature-box amber">
+            <div class="feature-title">٤. زيادة إنتاج الحقول القديمة</div>
+            <p class="feature-desc">إعادة تحليل البيانات السيزمية للمكامن لتحديد أفضل أماكن الحفر وفرص الإنتاج.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SHARAIHA 05: TECHNICAL CHALLENGES (WITH IMAGE) ==================== -->
+    <section class="slide" data-slide="5" id="slide-5">
+      <div class="slide-header-meta">
+        <span class="slide-tag">المحور الخامس</span>
+        <span style="font-size:13px; color:var(--text-muted);">التحديات والواقع</span>
+      </div>
+
+      <h2 class="slide-headline">
+        الصعوبات التقنية: <span class="highlight-cyan">الأنظمة القديمة وجودة البيانات</span>
+      </h2>
+      <p class="slide-subheadline">
+        التحدي الأكبر لتطبيق الذكاء الاصطناعي في شركات البترول ليس بناء النموذج الرياضي، بل ربطه بأرض الواقع.
+      </p>
+
+      <div class="grid-split-55-45">
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div class="glass-panel feature-box">
+            <div class="feature-title">١. الأنظمة القديمة (Legacy Systems)</div>
+            <p class="feature-desc">
+              الشركات تمتلك أنظمة تحكم ومراقبة (SCADA, PLCs) وقواعد بيانات قديمة تعود لسنوات طويلة وبتقنيات مختلفة غير متوافقة بسهولة مع أنظمة الـ AI الحديثة.
+            </p>
+          </div>
+
+          <div class="glass-panel feature-box amber">
+            <div class="feature-title">٢. جودة ونظافة البيانات (Data Quality)</div>
+            <p class="feature-desc">
+              بيانات غير مكتملة أو غير دقيقة تعني قرارات وتوصيات خاطئة (Garbage In &rarr; Garbage Out). النجاح يبدأ بجمع وتنظيف البيانات قبل تطبيق أي نموذج.
+            </p>
+          </div>
+
+          <div class="glass-panel" style="padding:12px 18px; background:rgba(0,210,230,0.06); border-right:4px solid var(--cyan-primary);">
+            <div style="font-size:14px; color:var(--text-main); line-height:1.5;">
+              <strong>الخلاصة التقنية:</strong> مشروع AI ناجح = <strong>بيانات نظيفة + ربط آمن + نموذج مناسب.</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-visual-card">
+          <img src="assets/images/subsurface_seismic.jpg" alt="ربط البيانات والأنظمة القديمة" loading="lazy" />
+          <div class="visual-overlay-badge">
+            <span class="visual-badge-title">ربط طبقات البيانات والأنظمة القديمة</span>
+            <span class="visual-badge-tag">DATA INTEGRATION</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SHARAIHA 06: CYBERSECURITY & HUMAN IN LOOP (WITH IMAGE) ==================== -->
+    <section class="slide" data-slide="6" id="slide-6">
+      <div class="slide-header-meta">
+        <span class="slide-tag">المحور السادس</span>
+        <span style="font-size:13px; color:var(--text-muted);">الأمن والسلامة</span>
+      </div>
+
+      <h2 class="slide-headline">
+        الأمن السيبراني: <span class="highlight-amber">والإنسان في حلقة القرار (Human-in-the-Loop)</span>
+      </h2>
+      <p class="slide-subheadline">
+        عندما يرتبط الذكاء الاصطناعي بأنظمة التشغيل الميدانية، تصبح حماية البيانات وسلامة المنشأة أولوية قصوى.
+      </p>
+
+      <div class="grid-split-45-55">
+        <div class="slide-visual-card">
+          <img src="assets/images/control_room.jpg" alt="غرفة التحكم وحوكمة قرارات الذكاء الاصطناعي" loading="lazy" />
+          <div class="visual-overlay-badge">
+            <span class="visual-badge-title">غرفة التحكم وإشراف المهندس</span>
+            <span class="visual-badge-tag">HUMAN OVERSIGHT</span>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div class="glass-panel feature-box danger">
+            <div class="feature-title">التحدي: مخاطر التلاعب بقراءات الحساسات</div>
+            <p class="feature-desc">لو حدث تلاعب في بيانات الحساسات، قد يصل الـ AI لقرار تشغيلي خاطئ ومؤثر على سلامة المنشأة.</p>
+          </div>
+
+          <div class="glass-panel feature-box success">
+            <div class="feature-title">الحل الأساسي: الإنسان في حلقة القرار (Human-in-the-Loop)</div>
+            <p class="feature-desc">الذكاء الاصطناعي يحلل ويقترح التوصيات، والمهندس يراجع ويعتمد القرار النهائي قبل التنفيذ.</p>
+          </div>
+
+          <div class="glass-panel feature-box amber">
+            <div class="feature-title">حواجز أمان ميكانيكية مستقلة</div>
+            <p class="feature-desc">أنظمة إيقاف الطوارئ الفيزيائية (ESD) تعمل باستقلالية تامة لحماية الأرواح والمنشآت تحت أي ظرف.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SHARAIHA 07: SAFE ADOPTION ROADMAP ==================== -->
+    <section class="slide" data-slide="7" id="slide-7">
+      <div class="slide-header-meta">
+        <span class="slide-tag">المحور السابع</span>
+        <span style="font-size:13px; color:var(--text-muted);">الخارطة العملية</span>
+      </div>
+
+      <h2 class="slide-headline">
+        خطوات إدخال الـ AI <span class="highlight-cyan">في شركة بترول بشكل آمن</span>
+      </h2>
+      <p class="slide-subheadline">
+        المنهجية العملية المتدرجة لتبني حلول الذكاء الاصطناعي بنجاح وحماية المنشآت التشغيلية.
+      </p>
+
+      <!-- 10 Steps Grid -->
+      <div class="steps-10-grid">
+        <div class="step-box-item">
+          <div class="step-num-badge">٠١</div>
+          <div class="step-title-text">حدد المشكلة</div>
+          <div class="step-desc-text">نبدأ بمشكلة واضحة كتقليل الأعطال، ولا نستخدم AI لمجرد التقنية.</div>
+        </div>
+
+        <div class="step-box-item">
+          <div class="step-num-badge">٠٢</div>
+          <div class="step-title-text">تأكد من وجود Data جيدة</div>
+          <div class="step-desc-text">جمع البيانات والتأكد أنها كافية، صحيحة، ومنظمة.</div>
+        </div>
+
+        <div class="step-box-item">
+          <div class="step-num-badge">٠٣</div>
+          <div class="step-title-text">اختبر الـ AI</div>
+          <div class="step-desc-text">تجربة الـ Model على بيانات قديمة للتحقق من دقته في التنبؤ.</div>
+        </div>
+
+        <div class="step-box-item">
+          <div class="step-num-badge">٠٤</div>
+          <div class="step-title-text">ابدأ بـ Pilot صغير</div>
+          <div class="step-desc-text">نبدأ بعدد قليل من الآبار أو المعدات ونقيس النتائج قبل التوسع.</div>
+        </div>
+
+        <div class="step-box-item">
+          <div class="step-num-badge">٠٥</div>
+          <div class="step-title-text">خلّي الإنسان في الـ Loop</div>
+          <div class="step-desc-text">الـ AI يقدم Recommendation والمهندس يراجع ويوافق قبل التنفيذ.</div>
+        </div>
+
+        <div class="step-box-item">
+          <div class="step-num-badge">٠٦</div>
+          <div class="step-title-text">Security & Safety Checks</div>
+          <div class="step-desc-text">تحديد صلاحيات الوصول واختبار سيناريوهات الأخطاء والاختراق.</div>
+        </div>
+
+        <div class="step-box-item">
+          <div class="step-num-badge">٠٧</div>
+          <div class="step-title-text">ضع نظام Fail-Safe</div>
+          <div class="step-desc-text">رجوع النظام للوضع الآمن تلقائياً مع إمكانية التدخل اليدوي الفوري.</div>
+        </div>
+
+        <div class="step-box-item">
+          <div class="step-num-badge">٠٨</div>
+          <div class="step-title-text">راقب الـ AI باستمرار</div>
+          <div class="step-desc-text">متابعة أداء الـ Model ورصد أي انخفاض في الدقة مع تغير البيانات.</div>
+        </div>
+
+        <div class="step-box-item">
+          <div class="step-num-badge">٠٩</div>
+          <div class="step-title-text">قِس الـ Business Value</div>
+          <div class="step-desc-text">قياس زيادة الإنتاج، تقليل التكلفة، وانخفاض ساعات التوقف.</div>
+        </div>
+
+        <div class="step-box-item" style="border-color:var(--amber-primary); background:rgba(245,166,35,0.06);">
+          <div class="step-num-badge" style="color:var(--amber-primary);">١٠</div>
+          <div class="step-title-text" style="color:var(--amber-primary);">وسّع التطبيق تدريجياً</div>
+          <div class="step-desc-text">بعد نجاح التجربة نتوسع من 10 آبار &larr; 50 &larr; 200 بئر.</div>
+        </div>
+      </div>
+
+      <!-- Visual Process Summary Bar -->
+      <div class="process-flow-bar">
+        <span class="process-node">Problem</span>
+        <span class="process-arrow">&larr;</span>
+        <span class="process-node">Data</span>
+        <span class="process-arrow">&larr;</span>
+        <span class="process-node">Test</span>
+        <span class="process-arrow">&larr;</span>
+        <span class="process-node">Pilot</span>
+        <span class="process-arrow">&larr;</span>
+        <span class="process-node">Human Review</span>
+        <span class="process-arrow">&larr;</span>
+        <span class="process-node">Secure</span>
+        <span class="process-arrow">&larr;</span>
+        <span class="process-node">Monitor</span>
+        <span class="process-arrow">&larr;</span>
+        <span class="process-node">Prove Value</span>
+        <span class="process-arrow">&larr;</span>
+        <span class="process-node" style="color:var(--amber-primary);">Scale</span>
+      </div>
+    </section>
+
+    <!-- ==================== SHARAIHA 08: CONCLUSION (WITH FULL ROADMAP) ==================== -->
+    <section class="slide" data-slide="8" id="slide-8">
+      <div class="slide-header-meta">
+        <span class="slide-tag">الخاتمة والرؤية المستقبلية</span>
+        <span style="font-size:13px; color:var(--text-muted);">خارطة الطريق وسؤال الختام</span>
+      </div>
+
+      <h2 class="slide-headline">
+        الخاتمة: <span class="highlight-cyan">الإنسان + الذكاء الاصطناعي = قرارات أفضل</span>
+      </h2>
+      <p class="slide-subheadline">
+        ابدأ صغيراً (PoC) &larr; أثبت القيمة الاقتصادية والأمان &larr; وسّع النطاق عبر منشآت وحقول الشركة.
+      </p>
+
+      <div class="grid-split-45-55" style="margin-bottom:16px;">
+        <!-- 3-Phase Roadmap Column -->
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div class="glass-panel" style="padding:14px 18px; border-right:4px solid var(--cyan-primary);">
+            <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--cyan-primary); font-weight:700; margin-bottom:2px;">المرحلة ٠١</div>
+            <div style="font-weight:800; font-size:15px; color:var(--text-main); margin-bottom:4px;">١. ابدأ صغيراً (مشروع تجريبي PoC)</div>
+            <div style="font-size:12.5px; color:var(--text-muted); line-height:1.4;">اختيار مشكلة واضحة على مجموعة آبار محددة أو توربينة حرجة.</div>
+          </div>
+
+          <div class="glass-panel" style="padding:14px 18px; border-right:4px solid var(--amber-primary);">
+            <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--amber-primary); font-weight:700; margin-bottom:2px;">المرحلة ٠٢</div>
+            <div style="font-weight:800; font-size:15px; color:var(--text-main); margin-bottom:4px;">٢. إثبات القيمة والأمان (Prove Value)</div>
+            <div style="font-size:12.5px; color:var(--text-muted); line-height:1.4;">قياس انخفاض ساعات التوقف وزيادة إنتاج الزيت تحت إشراف المهندس.</div>
+          </div>
+
+          <div class="glass-panel" style="padding:14px 18px; border-right:4px solid var(--success);">
+            <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--success); font-weight:700; margin-bottom:2px;">المرحلة ٠٣</div>
+            <div style="font-weight:800; font-size:15px; color:var(--text-main); margin-bottom:4px;">٣. توسيع النطاق (Scale Up)</div>
+            <div style="font-size:12.5px; color:var(--text-muted); line-height:1.4;">تعميم الحلول الناجحة على مستوى كافة حقول ومنشآت الشركة.</div>
+          </div>
+        </div>
+
+        <!-- Climax Box -->
+        <div class="glass-panel" style="padding:24px 28px; text-align:center; display:flex; flex-direction:column; justify-content:center; background:radial-gradient(circle at 50% 50%, rgba(0,210,230,0.12) 0%, rgba(14,29,36,0.95) 80%); border:1px solid var(--border-strong);">
+          <div style="font-family:var(--font-heading); font-size:12px; color:var(--text-muted); letter-spacing:1px; margin-bottom:8px; font-weight:700;">سؤال الختام التنفيذي</div>
+          
+          <div style="font-size:16px; color:var(--text-muted); margin-bottom:4px;">السؤال الحقيقي لم يعد:</div>
+          <div style="font-family:var(--font-heading); font-size:clamp(19px, 2.2vw, 26px); font-weight:900; color:var(--cyan-primary); margin-bottom:12px;">
+            "هل يمكن استخدام الذكاء الاصطناعي في البترول؟" &mdash; <span style="color:#fff;">بالفعل يُستخدم.</span>
+          </div>
+
+          <div style="font-size:16px; color:var(--text-muted); margin-bottom:4px;">السؤال الحقيقي أصبح:</div>
+          <div style="font-family:var(--font-heading); font-size:clamp(17px, 2vw, 24px); font-weight:800; color:var(--amber-primary); margin-bottom:18px;">
+            "أين نستخدمه بأمان، واقتصادية، وفاعلية؟"
+          </div>
+
+          <div style="display:inline-flex; align-items:center; justify-content:center; gap:10px; background:rgba(0,0,0,0.45); padding:8px 18px; border-radius:var(--radius-full); border:1px solid var(--border-subtle); font-size:14px; font-weight:700; margin:0 auto;">
+            <span>خبرة المهندس</span>
+            <span style="color:var(--cyan-primary); font-size:16px;">+</span>
+            <span>سرعة وقدرة الذكاء الاصطناعي</span>
+            <span style="color:var(--amber-primary); font-size:16px;">=</span>
+            <span style="color:var(--success); font-size:15px;">قرارات تشغيلية أفضل وأكثر أماناً</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bottom Presentation Controls Dock -->
+  <footer class="controls-dock">
+    <div class="progress-track" id="progressTrack"></div>
+
+    <div class="nav-buttons-group">
+      <button class="nav-btn" id="prevBtn" title="الشريحة السابقة (السهم الأيمن)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="9 18 15 12 9 6" />
+        </svg>
+      </button>
+
+      <div class="slide-dots-indicator" id="slideDots"></div>
+
+      <button class="nav-btn" id="nextBtn" title="الشريحة التالية (السهم الأيسر / المسافة)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+      </button>
+    </div>
+
+    <div>
+      <span style="font-size:12.5px; color:var(--text-muted); font-family:var(--font-heading);">
+        استخدم الأسهم <strong>&larr; &rarr;</strong> أو <strong>Space</strong> للتنقل &bull; <strong>P</strong> للملاحظات
+      </span>
+    </div>
+  </footer>
+
+  <!-- Presenter Notes Drawer -->
+  <aside class="presenter-drawer" id="presenterDrawer" aria-label="Presenter Notes">
+    <div class="drawer-header">
+      <div class="drawer-title">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+        </svg>
+        <span>نص الإلقاء للشريحة الحالية</span>
+      </div>
+      <button class="drawer-close" id="drawerClose" title="إغلاق">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawerBody">
+      <!-- Injected by app.js -->
+    </div>
+  </aside>
+
+  <!-- Slide Overview Grid Modal -->
+  <div class="modal-backdrop" id="overviewModal">
+    <div class="overview-modal">
+      <div class="modal-top">
+        <div style="font-family:var(--font-heading); font-size:17px; font-weight:800; color:var(--text-main);">
+          فهرس شرائح العرض التقديمي
+        </div>
+        <button class="drawer-close" id="overviewClose">&times;</button>
+      </div>
+      <div class="overview-grid">
+        <div class="overview-card current" data-slide="1">
+          <div class="overview-card-num">شريحة ٠١</div>
+          <div class="overview-card-title">١. المقدمة ومسار البيانات والقرار</div>
+        </div>
+        <div class="overview-card" data-slide="2">
+          <div class="overview-card-num">شريحة ٠٢</div>
+          <div class="overview-card-title">٢. التكلفة العالية وازاي هنقللها</div>
+        </div>
+        <div class="overview-card" data-slide="3">
+          <div class="overview-card-num">شريحة ٠٣</div>
+          <div class="overview-card-title">٣. التطبيقات العملية في الشركات العالمية</div>
+        </div>
+        <div class="overview-card" data-slide="4">
+          <div class="overview-card-num">شريحة ٠٤</div>
+          <div class="overview-card-title">٤. التطبيق في مصر: جابكو بخليج السويس</div>
+        </div>
+        <div class="overview-card" data-slide="5">
+          <div class="overview-card-num">شريحة ٠٥</div>
+          <div class="overview-card-title">٥. الصعوبات التقنية وجودة البيانات</div>
+        </div>
+        <div class="overview-card" data-slide="6">
+          <div class="overview-card-num">شريحة ٠٦</div>
+          <div class="overview-card-title">٦. الأمن السيبراني والإنسان في حلقة القرار</div>
+        </div>
+        <div class="overview-card" data-slide="7">
+          <div class="overview-card-num">شريحة ٠٧</div>
+          <div class="overview-card-title">٧. خطوات إدخال الـ AI بشكل آمن (الـ 10 خطوات)</div>
+        </div>
+        <div class="overview-card" data-slide="8">
+          <div class="overview-card-num">شريحة ٠٨</div>
+          <div class="overview-card-title">٨. الخاتمة وسؤال الختام الحقيقي</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
