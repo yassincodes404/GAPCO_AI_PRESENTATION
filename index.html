@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>الذكاء الاصطناعي في قطاع البترول — GUPCO</title>
-  <meta name="description" content="عرض تقديمي بسيط وعملي حول تطبيقات الذكاء الاصطناعي في قطاع البترول وتطبيقات جابكو في خليج السويس." />
+  <title>AI in the Oil & Gas Industry — GUPCO Presentation</title>
+  <meta name="description" content="A clear, practical executive and technical presentation on Artificial Intelligence in Oil & Gas operations, cost control, and safe implementation." />
 
   <!-- Favicon SVG -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23071014'/><circle cx='50' cy='50' r='30' stroke='%2300d2e6' stroke-width='6' fill='none'/><polygon points='50,25 70,65 30,65' fill='%23f5a623'/></svg>" />
@@ -32,57 +32,57 @@
         </svg>
         <span>PETRO<span class="cyan">AI</span> // <span class="amber">GUPCO</span></span>
       </div>
-      <span class="hud-badge">عرض تقديمي 2026</span>
+      <span class="hud-badge">EXECUTIVE DECK 2026</span>
     </div>
 
     <div class="hud-center">
       <div class="slide-title-indicator">
-        الشريحة <span class="active-num">01</span> / <span class="total-num">08</span>
+        SLIDE <span class="active-num">01</span> / <span class="total-num">11</span>
       </div>
     </div>
 
     <div class="hud-actions">
       <!-- Voice TTS Button -->
-      <button class="hud-btn" id="hudVoiceBtn" title="قراءة الشرح صوتياً (V)">
+      <button class="hud-btn" id="hudVoiceBtn" title="Read Aloud Presentation (V)">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
           <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />
         </svg>
-        <span>استمع للشرح</span>
+        <span>Voice Narration</span>
       </button>
 
       <!-- Speaker Notes Button -->
-      <button class="hud-btn" id="notesToggleBtn" title="ملاحظات الإلقاء (P)">
+      <button class="hud-btn" id="notesToggleBtn" title="Speaker Notes (P)">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
           <polyline points="14 2 14 8 20 8" />
           <line x1="16" y1="13" x2="8" y2="13" />
           <line x1="16" y1="17" x2="8" y2="17" />
         </svg>
-        <span>ملاحظات المتحدث</span>
+        <span>Speaker Notes</span>
       </button>
 
       <!-- Overview Grid Button -->
-      <button class="hud-btn" id="overviewToggleBtn" title="فهرس الشرائح (O)">
+      <button class="hud-btn" id="overviewToggleBtn" title="Slide Index (O)">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <rect x="3" y="3" width="7" height="7" />
           <rect x="14" y="3" width="7" height="7" />
           <rect x="14" y="14" width="7" height="7" />
           <rect x="3" y="14" width="7" height="7" />
         </svg>
-        <span>الفهرس</span>
+        <span>Index</span>
       </button>
 
       <!-- Mode Toggle Button -->
-      <button class="hud-btn" id="modeToggleBtn" title="نمط التمرير / الشرائح (M)">
+      <button class="hud-btn" id="modeToggleBtn" title="Deck / Scroll Mode (M)">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M4 6h16M4 12h16M4 18h16" />
         </svg>
-        <span>عرض التمرير</span>
+        <span>Scroll View</span>
       </button>
 
       <!-- Fullscreen Button -->
-      <button class="hud-btn" id="fullscreenToggleBtn" title="ملء الشاشة (F)">
+      <button class="hud-btn" id="fullscreenToggleBtn" title="Toggle Fullscreen (F)">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
         </svg>
@@ -93,443 +93,640 @@
   <!-- Presentation Main Viewport -->
   <main class="presentation-viewport" id="viewport">
 
-    <!-- ==================== SHARAIHA 01: INTRO (WITH HERO IMAGE) ==================== -->
+    <!-- ==================== SLIDE 01: INTRO & THE BIG QUESTION ==================== -->
     <section class="slide active" data-slide="1" id="slide-1">
       <div class="slide-header-meta">
-        <span class="slide-tag">المحور الأول</span>
-        <span style="font-size:13px; color:var(--text-muted);">المقدمة العامة</span>
+        <span class="slide-tag">MODULE 01 // OVERVIEW</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">THE CORE QUESTION</span>
       </div>
 
       <div class="grid-split-55-45">
         <div>
-          <div class="hero-pill" style="margin-bottom:12px;">
-            <span>الذكاء الاصطناعي في قطاع البترول والغاز</span>
-          </div>
-
-          <h1 class="slide-headline" style="font-size:clamp(24px, 3.2vw, 40px); margin-bottom:12px;">
-            من كميات البيانات الضخمة<br />
-            <span style="color:var(--cyan-primary);">إلى قرارات تشغيلية أسرع وأدق</span>
+          <h1 class="slide-headline">
+            The Big Question:<br />
+            <span class="highlight-cyan">Can AI Be Used in the Petroleum Industry?</span>
           </h1>
 
-          <p class="slide-subheadline" style="font-size:15.5px; line-height:1.6; margin-bottom:18px;">
-            قطاع البترول يعتمد على بيانات مستمرة من الآبار والمعدات والإنتاج. الهدف من استخدام الذكاء الاصطناعي هو مساعدة المهندس في اتخاذ أفضل قرار، وتحسين العمليات، وتقليل التكاليف.
+          <p class="slide-subheadline">
+            Can AI truly transform daily oil and gas operations, or is it just expensive hype? This presentation provides practical answers on real business value, costs, and safe implementation.
           </p>
 
-          <div class="hero-flow-bar">
-            <span class="flow-step">البيانات</span>
-            <span class="flow-arrow">&larr;</span>
-            <span class="flow-step" style="color:var(--cyan-primary);">الذكاء الاصطناعي</span>
-            <span class="flow-arrow">&larr;</span>
-            <span class="flow-step">الرؤى (Insights)</span>
-            <span class="flow-arrow">&larr;</span>
-            <span class="flow-step" style="color:var(--amber-primary);">قرار المهندس</span>
+          <!-- 4 Core Agenda Questions -->
+          <div style="display:flex; flex-direction:column; gap:8px; margin-bottom:14px;">
+            <div class="glass-panel feature-box">
+              <div class="feature-title" style="font-size:14px;">1. Is AI Worth the Cost?</div>
+              <div class="feature-desc">How to deliver real business ROI and avoid overspending on expensive tools.</div>
+            </div>
+
+            <div class="glass-panel feature-box amber">
+              <div class="feature-title" style="font-size:14px;">2. Where Does It Work in the Field?</div>
+              <div class="feature-desc">Proven use cases in maintenance, drilling, and mature field operations like GUPCO.</div>
+            </div>
+
+            <div class="glass-panel feature-box success">
+              <div class="feature-title" style="font-size:14px;">3. How Do We Start Safely?</div>
+              <div class="feature-desc">Practical steps to connect old systems and keep domain engineers in full control.</div>
+            </div>
           </div>
 
-          <div class="glass-panel" style="padding:12px 18px; border-right:4px solid var(--cyan-primary); background:rgba(0,210,230,0.06);">
-            <span style="font-size:14px; font-weight:700; color:var(--text-main);">
-              💡 المبدأ الأساسي: الـ AI أداة لدعم القرار ومساعدة الإنسان &mdash; وليس بديلاً عن المهندس.
+          <div class="hero-flow-bar" style="margin-bottom:12px;">
+            <span class="flow-step">Field Data</span>
+            <span class="flow-arrow">&rarr;</span>
+            <span class="flow-step" style="color:var(--cyan-primary);">AI Analysis</span>
+            <span class="flow-arrow">&rarr;</span>
+            <span class="flow-step">Clear Insights</span>
+            <span class="flow-arrow">&rarr;</span>
+            <span class="flow-step" style="color:var(--amber-primary);">Engineer Decision</span>
+          </div>
+
+          <div class="glass-panel" style="padding:10px 16px; border-left:4px solid var(--cyan-primary); background:rgba(0,210,230,0.06);">
+            <span style="font-size:13px; font-weight:700; color:var(--text-main);">
+              💡 Core Message: AI does not replace engineers — it assists them in making faster, safer, and cheaper operational decisions.
             </span>
           </div>
         </div>
 
         <div class="slide-visual-card">
-          <img src="assets/images/hero_oilfield.jpg" alt="منشآت البترول والبيانات الذكية" loading="lazy" />
+          <img src="assets/images/hero_oilfield.jpg" alt="Oilfield data and offshore platforms" loading="lazy" />
           <div class="visual-overlay-badge">
-            <span class="visual-badge-title">المنشآت البترولية وتدفق البيانات</span>
-            <span class="visual-badge-tag">DATA TO DECISION</span>
+            <span class="visual-badge-title">From Data to Decision</span>
+            <span class="visual-badge-tag">DATA &rarr; ACTION</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SHARAIHA 02: COST & ECONOMICS (WITH IMAGE) ==================== -->
+    <!-- ==================== SLIDE 02: HOW TO GET REAL VALUE ==================== -->
     <section class="slide" data-slide="2" id="slide-2">
       <div class="slide-header-meta">
-        <span class="slide-tag">المحور الثاني</span>
-        <span style="font-size:13px; color:var(--text-muted);">إدارة التكلفة والعائد</span>
+        <span class="slide-tag">MODULE 02 // STRATEGY</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">5-STEP ADOPTION ROADMAP</span>
       </div>
 
       <h2 class="slide-headline">
-        التكلفة العالية <span class="highlight-cyan">وازاي هنقللها لأن هدفنا في الآخر البزنس</span>
+        How to Get Real Value from AI: <span class="highlight-cyan">A 5-Step Roadmap</span>
       </h2>
       <p class="slide-subheadline">
-        أي تكنولوجيا نستخدمها لازم تحقق قيمة اقتصادية واضحة: إما زيادة إنتاج، أو تقليل تكلفة، أو منع توقف وأعطال.
+        Do not adopt AI just for technology's sake. Follow a simple, proven step-by-step path that guarantees clear business value.
       </p>
 
-      <div class="grid-split-55-45">
-        <div style="display:flex; flex-direction:column; gap:12px;">
-          <div class="glass-panel feature-box danger">
-            <div class="feature-title" style="color:var(--danger);">المشكلة: الاستخدام غير المحسوب</div>
-            <p class="feature-desc">
-              استخدام الذكاء الاصطناعي بشكل مفرط بدون تحكم أو استخدام أكبر وأغلى Models في كل مهمة يؤدي إلى استنزاف الميزانية وتكاليف تشغيل غير مبررة.
-            </p>
-          </div>
-
-          <div class="glass-panel feature-box success">
-            <div class="feature-title" style="color:var(--success);">الحل: استخدام ذكي ومناسب للمشكلة</div>
-            <p class="feature-desc">
-              مش لازم نستخدم أغلى Model لكل مهمة. نستخدم Models صغيرة ومتخصصة في المهام البسيطة، ونوفر الموديلات الكبرى للمسائل المعقدة فقط.
-            </p>
-          </div>
-
-          <div class="glass-panel" style="padding:14px 18px; background:rgba(245,166,35,0.06); border-right:4px solid var(--amber-primary);">
-            <div style="font-family:var(--font-heading); font-size:15px; font-weight:800; color:var(--amber-primary); margin-bottom:4px;">
-              القاعدة الذهبية في البزنس
-            </div>
-            <p style="font-size:13.5px; color:var(--text-main);">
-              <strong>"القيمة المحققة للمشروع > تكلفة الذكاء الاصطناعي"</strong> &mdash; نحدد المشكلة، نقيس العائد، ثم نبدأ التطبيق.
-            </p>
-          </div>
+      <div class="grid-5" style="margin-bottom:16px;">
+        <div class="glass-panel feature-box">
+          <div style="font-family:var(--font-mono); font-size:12px; font-weight:800; color:var(--cyan-primary); margin-bottom:3px;">STEP 01</div>
+          <div class="feature-title" style="font-size:14px;">1. Pick Real Problem</div>
+          <div class="feature-desc">Start with an expensive bottleneck (like frequent pump failure or gas loss).</div>
         </div>
 
-        <div class="slide-visual-card">
-          <img src="assets/images/ai_cost.jpg" alt="إدارة تكاليف وحوسبة الذكاء الاصطناعي" loading="lazy" />
-          <div class="visual-overlay-badge">
-            <span class="visual-badge-title">إدارة حوسبة وتكاليف الـ AI</span>
-            <span class="visual-badge-tag">COMPUTE ROI</span>
-          </div>
+        <div class="glass-panel feature-box">
+          <div style="font-family:var(--font-mono); font-size:12px; font-weight:800; color:var(--cyan-primary); margin-bottom:3px;">STEP 02</div>
+          <div class="feature-title" style="font-size:14px;">2. Use Good Data</div>
+          <div class="feature-desc">Make sure sensor readings and logs are accurate, clean, and organized.</div>
         </div>
+
+        <div class="glass-panel feature-box amber">
+          <div style="font-family:var(--font-mono); font-size:12px; font-weight:800; color:var(--amber-primary); margin-bottom:3px;">STEP 03</div>
+          <div class="feature-title" style="font-size:14px;">3. Test Small Pilot</div>
+          <div class="feature-desc">Run a simple trial on only 1 or 2 wells before spending big money.</div>
+        </div>
+
+        <div class="glass-panel feature-box amber">
+          <div style="font-family:var(--font-mono); font-size:12px; font-weight:800; color:var(--amber-primary); margin-bottom:3px;">STEP 04</div>
+          <div class="feature-title" style="font-size:14px;">4. Track Results</div>
+          <div class="feature-desc">Measure clear gains: lower costs, higher production, and less downtime.</div>
+        </div>
+
+        <div class="glass-panel feature-box success">
+          <div style="font-family:var(--font-mono); font-size:12px; font-weight:800; color:var(--success); margin-bottom:3px;">STEP 05</div>
+          <div class="feature-title" style="font-size:14px;">5. Scale Up</div>
+          <div class="feature-desc">Expand the solution across other fields once the pilot proves success.</div>
+        </div>
+      </div>
+
+      <div class="process-flow-bar" style="margin-bottom:14px;">
+        <span class="process-node">1. Pick Problem</span>
+        <span class="process-arrow">&rarr;</span>
+        <span class="process-node">2. Clean Data</span>
+        <span class="process-arrow">&rarr;</span>
+        <span class="process-node">3. Small Pilot</span>
+        <span class="process-arrow">&rarr;</span>
+        <span class="process-node">4. Track Results</span>
+        <span class="process-arrow">&rarr;</span>
+        <span class="process-node" style="color:var(--amber-primary);">5. Scale Up</span>
+      </div>
+
+      <div class="glass-panel" style="padding:12px 18px; border-left:4px solid var(--amber-primary); background:rgba(245,166,35,0.06);">
+        <span style="font-size:13.5px; font-weight:700; color:var(--text-main);">
+          💡 Golden Rule: <strong>Start Small &rarr; Prove Value &rarr; Scale Up.</strong>
+        </span>
       </div>
     </section>
 
-    <!-- ==================== SHARAIHA 03: GLOBAL APPLICATIONS (WITH IMAGE) ==================== -->
+    <!-- ==================== SLIDE 03: WHEN AI COSTS MORE THAN IT SAVES ==================== -->
     <section class="slide" data-slide="3" id="slide-3">
       <div class="slide-header-meta">
-        <span class="slide-tag">المحور الثالث</span>
-        <span style="font-size:13px; color:var(--text-muted);">تجارب حقيقية</span>
+        <span class="slide-tag">MODULE 03 // COST REALITY</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">LESSONS IN OVERSPENDING</span>
       </div>
-
-      <h2 class="slide-headline">
-        التطبيقات العملية <span class="highlight-cyan">في شركات البترول العالمية</span>
-      </h2>
-      <p class="slide-subheadline">
-        الذكاء الاصطناعي يُستخدم بالفعل في عمليات إنتاج واستكشاف حقيقية لدى كبرى الشركات العالمية.
-      </p>
-
-      <div class="grid-split-45-55">
-        <div class="slide-visual-card">
-          <img src="assets/images/shell_subsea.jpg" alt="تطبيقات الصيانة التنبؤية بالذكاء الاصطناعي" loading="lazy" />
-          <div class="visual-overlay-badge">
-            <span class="visual-badge-title">الصيانة التنبؤية للمعدات البحرية</span>
-            <span class="visual-badge-tag">PREDICTIVE AI</span>
-          </div>
-        </div>
-
-        <div style="display:flex; flex-direction:column; gap:10px;">
-          <div class="glass-panel feature-box">
-            <div class="feature-title">Shell &mdash; التنبؤ بأعطال المضخات</div>
-            <p class="feature-desc">اكتشاف نمط مسبق في بيانات الاهتزاز والحرارة يظهر قبل حدوث أعطال المضخات بالمنصات البحرية.</p>
-          </div>
-
-          <div class="glass-panel feature-box amber">
-            <div class="feature-title">BP &mdash; تسريع تخطيط الآبار</div>
-            <p class="feature-desc">استخدام الذكاء الاصطناعي لاختبار ومحاكاة آلاف سيناريوهات حفر الآبار في وقت قياسي ومساعدة المهندس.</p>
-          </div>
-
-          <div class="glass-panel feature-box">
-            <div class="feature-title">Chevron &mdash; تحليل البيانات السيزمية</div>
-            <p class="feature-desc">مساعدة الجيولوجيين في قراءة ومقارنة تقارير الحفر والطبقات الأرضية بسرعة وكفاءة عالية.</p>
-          </div>
-
-          <div class="glass-panel feature-box amber">
-            <div class="feature-title">ADNOC &mdash; التحكم الذاتي في غاز الرفع</div>
-            <p class="feature-desc">تطبيق نظام RoboWell للتحكم الذاتي في حقن غاز الرفع بالآبار البحرية لتوفير استهلاك الغاز وزيادة الإنتاج.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SHARAIHA 04: GUPCO GULF OF SUEZ (WITH IMAGE) ==================== -->
-    <section class="slide" data-slide="4" id="slide-4">
-      <div class="slide-header-meta">
-        <span class="slide-tag">المحور الرابع</span>
-        <span style="font-size:13px; color:var(--text-muted);">الفصل المصري</span>
-      </div>
-
-      <h2 class="slide-headline">
-        التطبيق في مصر: <span class="highlight-amber">شركة جابكو (GUPCO) بخليج السويس</span>
-      </h2>
-      <p class="slide-subheadline">
-        خليج السويس يحتوي على أصول بحرية ناضجة، وتحديات حقيقية يمكن للذكاء الاصطناعي المساعدة في حلها.
-      </p>
-
-      <div class="grid-split-45-55">
-        <div class="slide-visual-card">
-          <img src="assets/images/gupco_offshore.jpg" alt="منصات شركة جابكو في خليج السويس" loading="lazy" />
-          <div class="visual-overlay-badge">
-            <span class="visual-badge-title">أصول شركة جابكو البحرية بخليج السويس</span>
-            <span class="visual-badge-tag">GUPCO MATURE ASSETS</span>
-          </div>
-        </div>
-
-        <div class="grid-2">
-          <div class="glass-panel feature-box">
-            <div class="feature-title">١. سلامة الآبار (Well Integrity)</div>
-            <p class="feature-desc">تقييم ضغوط الآبار وتصنيف درجات خطورتها لتوجيه فرق الصيانة للأولوية القصوى.</p>
-          </div>
-
-          <div class="glass-panel feature-box amber">
-            <div class="feature-title">٢. تحسين الرفع بالغاز (Gas Lift)</div>
-            <p class="feature-desc">التوزيع الأمثل لكميات الغاز المحدودة بين الآبار للحصول على أعلى إنتاج زيت.</p>
-          </div>
-
-          <div class="glass-panel feature-box">
-            <div class="feature-title">٣. البنية التحتية المتقادمة</div>
-            <p class="feature-desc">الكشف المبكر عن تآكل الخطوط والأنابيب وتجنب التسريبات وحالات التوقف المفاجئ.</p>
-          </div>
-
-          <div class="glass-panel feature-box amber">
-            <div class="feature-title">٤. زيادة إنتاج الحقول القديمة</div>
-            <p class="feature-desc">إعادة تحليل البيانات السيزمية للمكامن لتحديد أفضل أماكن الحفر وفرص الإنتاج.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SHARAIHA 05: TECHNICAL CHALLENGES (WITH IMAGE) ==================== -->
-    <section class="slide" data-slide="5" id="slide-5">
-      <div class="slide-header-meta">
-        <span class="slide-tag">المحور الخامس</span>
-        <span style="font-size:13px; color:var(--text-muted);">التحديات والواقع</span>
-      </div>
-
-      <h2 class="slide-headline">
-        الصعوبات التقنية: <span class="highlight-cyan">الأنظمة القديمة وجودة البيانات</span>
-      </h2>
-      <p class="slide-subheadline">
-        التحدي الأكبر لتطبيق الذكاء الاصطناعي في شركات البترول ليس بناء النموذج الرياضي، بل ربطه بأرض الواقع.
-      </p>
 
       <div class="grid-split-55-45">
-        <div style="display:flex; flex-direction:column; gap:12px;">
-          <div class="glass-panel feature-box">
-            <div class="feature-title">١. الأنظمة القديمة (Legacy Systems)</div>
-            <p class="feature-desc">
-              الشركات تمتلك أنظمة تحكم ومراقبة (SCADA, PLCs) وقواعد بيانات قديمة تعود لسنوات طويلة وبتقنيات مختلفة غير متوافقة بسهولة مع أنظمة الـ AI الحديثة.
-            </p>
+        <div>
+          <h2 class="slide-headline">
+            When AI Costs More <span class="highlight-amber">Than It Saves</span>
+          </h2>
+          <p class="slide-subheadline">
+            Two major tech companies learned the same hard lesson: using powerful AI tools without spending limits quickly destroys budgets.
+          </p>
+
+          <div style="display:flex; flex-direction:column; gap:12px; margin-bottom:14px;">
+            <!-- Microsoft Case -->
+            <div class="case-card">
+              <div class="case-card-header">
+                <div class="case-card-title">1. Microsoft Case</div>
+                <span class="case-card-badge">LICENSES CANCELLED</span>
+              </div>
+              <p style="font-size:13px; color:var(--text-muted); line-height:1.45;">
+                Pulled expensive AI coding licenses from its engineering teams after tool costs became higher than the company could sustain.
+              </p>
+            </div>
+
+            <!-- Uber Case -->
+            <div class="case-card">
+              <div class="case-card-header">
+                <div class="case-card-title">2. Uber Case</div>
+                <span class="case-card-badge">BUDGET GONE IN 4 MONTHS</span>
+              </div>
+              <p style="font-size:13px; color:var(--text-muted); line-height:1.45;">
+                Uber's entire annual 2026 AI coding budget was completely spent in only 4 months because of uncontrolled, automated usage.
+              </p>
+            </div>
           </div>
 
-          <div class="glass-panel feature-box amber">
-            <div class="feature-title">٢. جودة ونظافة البيانات (Data Quality)</div>
-            <p class="feature-desc">
-              بيانات غير مكتملة أو غير دقيقة تعني قرارات وتوصيات خاطئة (Garbage In &rarr; Garbage Out). النجاح يبدأ بجمع وتنظيف البيانات قبل تطبيق أي نموذج.
-            </p>
-          </div>
-
-          <div class="glass-panel" style="padding:12px 18px; background:rgba(0,210,230,0.06); border-right:4px solid var(--cyan-primary);">
-            <div style="font-size:14px; color:var(--text-main); line-height:1.5;">
-              <strong>الخلاصة التقنية:</strong> مشروع AI ناجح = <strong>بيانات نظيفة + ربط آمن + نموذج مناسب.</strong>
+          <div class="glass-panel" style="padding:12px 18px; border-left:4px solid var(--danger); background:rgba(255,77,79,0.06);">
+            <div style="font-size:13.5px; font-weight:700; color:var(--text-main);">
+              ⚠️ The Big Lesson: Two very different companies. One same problem. <strong>AI without cost control quickly becomes a financial burden.</strong>
             </div>
           </div>
         </div>
 
         <div class="slide-visual-card">
-          <img src="assets/images/subsurface_seismic.jpg" alt="ربط البيانات والأنظمة القديمة" loading="lazy" />
+          <img src="assets/images/ai_cost.jpg" alt="AI cost governance and computing" loading="lazy" />
           <div class="visual-overlay-badge">
-            <span class="visual-badge-title">ربط طبقات البيانات والأنظمة القديمة</span>
-            <span class="visual-badge-tag">DATA INTEGRATION</span>
+            <span class="visual-badge-title">AI Cost Control &amp; Compute Budget</span>
+            <span class="visual-badge-tag">FINANCIAL CONTROL</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SHARAIHA 06: CYBERSECURITY & HUMAN IN LOOP (WITH IMAGE) ==================== -->
-    <section class="slide" data-slide="6" id="slide-6">
+    <!-- ==================== SLIDE 04: NOT EVERY TASK NEEDS SMARTEST MODEL ==================== -->
+    <section class="slide" data-slide="4" id="slide-4">
       <div class="slide-header-meta">
-        <span class="slide-tag">المحور السادس</span>
-        <span style="font-size:13px; color:var(--text-muted);">الأمن والسلامة</span>
+        <span class="slide-tag">MODULE 04 // MODEL SELECTION</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">RIGHT MODEL FOR THE JOB</span>
       </div>
 
       <h2 class="slide-headline">
-        الأمن السيبراني: <span class="highlight-amber">والإنسان في حلقة القرار (Human-in-the-Loop)</span>
+        Not Every Task Needs <span class="highlight-cyan">the Smartest Model</span>
       </h2>
       <p class="slide-subheadline">
-        عندما يرتبط الذكاء الاصطناعي بأنظمة التشغيل الميدانية، تصبح حماية البيانات وسلامة المنشأة أولوية قصوى.
+        You do not need an expensive super-model for simple work. Match the task to the right model size to save up to 80% on costs.
       </p>
+
+      <div class="model-tiers-grid">
+        <!-- Tier 1 -->
+        <div class="tier-col-card cyan">
+          <div class="tier-header">
+            <div class="tier-name">⚡ Small &amp; Fast Models</div>
+            <div class="tier-cost-tag" style="color:var(--cyan-primary);">LOWEST COST // FASTEST SPEED</div>
+          </div>
+          <ul class="tier-items-list">
+            <li>Reading sensor data &amp; numbers</li>
+            <li>Converting file formats</li>
+            <li>Simple search &amp; quick questions</li>
+            <li>Basic equipment status alerts</li>
+          </ul>
+        </div>
+
+        <!-- Tier 2 -->
+        <div class="tier-col-card amber">
+          <div class="tier-header">
+            <div class="tier-name">⚖️ Medium / Balanced Models</div>
+            <div class="tier-cost-tag" style="color:var(--amber-primary);">MODERATE COST // PRACTICAL</div>
+          </div>
+          <ul class="tier-items-list">
+            <li>Writing daily shift summaries</li>
+            <li>Checking production trends</li>
+            <li>Summarizing safety &amp; incident logs</li>
+            <li>Routine maintenance work orders</li>
+          </ul>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="tier-col-card purple">
+          <div class="tier-header">
+            <div class="tier-name">🧠 Big / Frontier Models</div>
+            <div class="tier-cost-tag" style="color:#c084fc;">HIGHEST COST // DEEP THINKING</div>
+          </div>
+          <ul class="tier-items-list">
+            <li>Complex geological studies</li>
+            <li>Multi-step field simulations</li>
+            <li>Reservoir modeling &amp; planning</li>
+            <li>Autonomous process logic</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="glass-panel" style="padding:14px 20px; border-left:4px solid var(--cyan-primary); background:rgba(0,210,230,0.06); text-align:center;">
+        <span style="font-family:var(--font-heading); font-size:16px; font-weight:800; color:var(--text-main);">
+          🎯 "The right model for the task, not the strongest model for every task."
+        </span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 05: OPTIMIZATION TECHNIQUES ==================== -->
+    <section class="slide" data-slide="5" id="slide-5">
+      <div class="slide-header-meta">
+        <span class="slide-tag">MODULE 05 // OPTIMIZATION</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">TOP RESULTS AT LOW COST</span>
+      </div>
+
+      <h2 class="slide-headline">
+        Optimization: <span class="highlight-cyan">Getting Top Results at a Fraction of the Cost</span>
+      </h2>
+      <p class="slide-subheadline">
+        Simple, practical techniques to get 95% of top AI performance while cutting computing costs and response times.
+      </p>
+
+      <div class="grid-3" style="margin-bottom:14px;">
+        <div class="glass-panel feature-box">
+          <div class="feature-title">1. Reduce Extra Text (Context)</div>
+          <div class="feature-desc">Send only the exact sensor numbers needed instead of huge files to stop wasting money.</div>
+        </div>
+
+        <div class="glass-panel feature-box amber">
+          <div class="feature-title">2. Stop Endless Loops</div>
+          <div class="feature-desc">Put strict limits on AI retries so a stuck automated tool never runs endlessly in the background.</div>
+        </div>
+
+        <div class="glass-panel feature-box success">
+          <div class="feature-title">3. Save Common Answers (Caching)</div>
+          <div class="feature-desc">Save answers for repeated daily questions so the AI does not calculate the same thing twice.</div>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:14px;">
+        <div class="glass-panel feature-box">
+          <div class="feature-title">4. Set Team Spending Limits</div>
+          <div class="feature-desc">Give each department a clear monthly budget cap to prevent surprise bills.</div>
+        </div>
+
+        <div class="glass-panel feature-box amber">
+          <div class="feature-title">5. Track Daily Usage</div>
+          <div class="feature-desc">Monitor daily AI usage dashboards to catch any sudden spikes before costs grow large.</div>
+        </div>
+      </div>
+
+      <div class="glass-panel" style="padding:12px 18px; border-left:4px solid var(--success); background:rgba(82,196,26,0.06);">
+        <span style="font-size:13.5px; font-weight:700; color:var(--text-main);">
+          💡 Core Principle: Smart engineering techniques consistently beat simply throwing more money at bigger models.
+        </span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 06: PROVEN GLOBAL APPLICATIONS ==================== -->
+    <section class="slide" data-slide="6" id="slide-6">
+      <div class="slide-header-meta">
+        <span class="slide-tag">MODULE 06 // GLOBAL PROOF</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">GLOBAL INDUSTRY BENCHMARKS</span>
+      </div>
 
       <div class="grid-split-45-55">
         <div class="slide-visual-card">
-          <img src="assets/images/control_room.jpg" alt="غرفة التحكم وحوكمة قرارات الذكاء الاصطناعي" loading="lazy" />
+          <img src="assets/images/shell_subsea.jpg" alt="Predictive maintenance and subsea operations" loading="lazy" />
           <div class="visual-overlay-badge">
-            <span class="visual-badge-title">غرفة التحكم وإشراف المهندس</span>
-            <span class="visual-badge-tag">HUMAN OVERSIGHT</span>
+            <span class="visual-badge-title">Global Energy Benchmarks</span>
+            <span class="visual-badge-tag">GLOBAL PROOF</span>
           </div>
         </div>
 
-        <div style="display:flex; flex-direction:column; gap:12px;">
-          <div class="glass-panel feature-box danger">
-            <div class="feature-title">التحدي: مخاطر التلاعب بقراءات الحساسات</div>
-            <p class="feature-desc">لو حدث تلاعب في بيانات الحساسات، قد يصل الـ AI لقرار تشغيلي خاطئ ومؤثر على سلامة المنشأة.</p>
+        <div>
+          <h2 class="slide-headline">
+            Proven Applications: <span class="highlight-cyan">What Energy Majors Do Today</span>
+          </h2>
+          <p class="slide-subheadline">
+            AI has moved from the laboratory into 24/7 field production across the world's leading oil companies:
+          </p>
+
+          <div style="display:flex; flex-direction:column; gap:9px; margin-bottom:12px;">
+            <div class="glass-panel feature-box">
+              <div class="feature-title">Shell &mdash; Predictive Pump Maintenance</div>
+              <div class="feature-desc">Perdido platform in the Gulf of Mexico spots 70% of pump failures early from vibration and heat trends.</div>
+            </div>
+
+            <div class="glass-panel feature-box amber">
+              <div class="feature-title">BP &mdash; Automated Well &amp; Drilling Design</div>
+              <div class="feature-desc">Simulates thousands of well trajectory scenarios in Azerbaijan, slashing planning time by up to 90%.</div>
+            </div>
+
+            <div class="glass-panel feature-box">
+              <div class="feature-title">Chevron &mdash; AI Prospecting &amp; Rock Analysis (ApEX)</div>
+              <div class="feature-desc">Analyzes decades of rock logs and seismic archives, finding high-yield prospects in minutes instead of weeks.</div>
+            </div>
+
+            <div class="glass-panel feature-box amber">
+              <div class="feature-title">ADNOC &mdash; Autonomous Gas Lift Control (RoboWell)</div>
+              <div class="feature-desc">AI autonomously regulates offshore gas lift injection, achieving a 30% boost in gas efficiency.</div>
+            </div>
           </div>
 
-          <div class="glass-panel feature-box success">
-            <div class="feature-title">الحل الأساسي: الإنسان في حلقة القرار (Human-in-the-Loop)</div>
-            <p class="feature-desc">الذكاء الاصطناعي يحلل ويقترح التوصيات، والمهندس يراجع ويعتمد القرار النهائي قبل التنفيذ.</p>
-          </div>
-
-          <div class="glass-panel feature-box amber">
-            <div class="feature-title">حواجز أمان ميكانيكية مستقلة</div>
-            <p class="feature-desc">أنظمة إيقاف الطوارئ الفيزيائية (ESD) تعمل باستقلالية تامة لحماية الأرواح والمنشآت تحت أي ظرف.</p>
+          <div class="glass-panel" style="padding:10px 16px; border-left:4px solid var(--cyan-primary); background:rgba(0,210,230,0.06);">
+            <div style="font-size:13px; font-weight:700; color:var(--text-main);">
+              🌍 <strong>The Logical Step:</strong> If global majors prove AI works in maintenance, gas lift, and geology &mdash; <em>how do we apply this directly to mature assets in Egypt?</em>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SHARAIHA 07: SAFE ADOPTION ROADMAP ==================== -->
+    <!-- ==================== SLIDE 07: LOCAL GUPCO ASSET CASE STUDY ==================== -->
     <section class="slide" data-slide="7" id="slide-7">
       <div class="slide-header-meta">
-        <span class="slide-tag">المحور السابع</span>
-        <span style="font-size:13px; color:var(--text-muted);">الخارطة العملية</span>
+        <span class="slide-tag">MODULE 07 // EGYPTIAN APPLICATION</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">GUPCO & GULF OF SUEZ MATURE ASSETS</span>
       </div>
 
-      <h2 class="slide-headline">
-        خطوات إدخال الـ AI <span class="highlight-cyan">في شركة بترول بشكل آمن</span>
-      </h2>
-      <p class="slide-subheadline">
-        المنهجية العملية المتدرجة لتبني حلول الذكاء الاصطناعي بنجاح وحماية المنشآت التشغيلية.
-      </p>
-
-      <!-- 10 Steps Grid -->
-      <div class="steps-10-grid">
-        <div class="step-box-item">
-          <div class="step-num-badge">٠١</div>
-          <div class="step-title-text">حدد المشكلة</div>
-          <div class="step-desc-text">نبدأ بمشكلة واضحة كتقليل الأعطال، ولا نستخدم AI لمجرد التقنية.</div>
+      <div class="grid-split-45-55">
+        <div class="slide-visual-card">
+          <img src="assets/images/gupco_offshore.jpg" alt="GUPCO offshore platforms in Gulf of Suez" loading="lazy" />
+          <div class="visual-overlay-badge">
+            <span class="visual-badge-title">GUPCO Offshore Infrastructure &bull; Gulf of Suez</span>
+            <span class="visual-badge-tag">MATURE BROWNFIELD</span>
+          </div>
         </div>
 
-        <div class="step-box-item">
-          <div class="step-num-badge">٠٢</div>
-          <div class="step-title-text">تأكد من وجود Data جيدة</div>
-          <div class="step-desc-text">جمع البيانات والتأكد أنها كافية، صحيحة، ومنظمة.</div>
-        </div>
+        <div>
+          <h2 class="slide-headline">
+            Local Case Study: <span class="highlight-amber">Real AI Opportunities for GUPCO</span>
+          </h2>
+          <p class="slide-subheadline">
+            GUPCO manages mature offshore assets in the Gulf of Suez. Decades of rich operational data make AI the ideal tool for 4 high-value use cases:
+          </p>
 
-        <div class="step-box-item">
-          <div class="step-num-badge">٠٣</div>
-          <div class="step-title-text">اختبر الـ AI</div>
-          <div class="step-desc-text">تجربة الـ Model على بيانات قديمة للتحقق من دقته في التنبؤ.</div>
-        </div>
+          <div class="grid-2" style="margin-bottom:12px;">
+            <div class="glass-panel feature-box">
+              <div class="feature-title">1. Well Integrity Risk Scoring</div>
+              <div class="feature-desc">ML analyzes wellhead pressures and annulus buildup across artificial lift wells to rank risk (Low/Med/High) &mdash; fixing risky wells before leaks occur.</div>
+            </div>
 
-        <div class="step-box-item">
-          <div class="step-num-badge">٠٤</div>
-          <div class="step-title-text">ابدأ بـ Pilot صغير</div>
-          <div class="step-desc-text">نبدأ بعدد قليل من الآبار أو المعدات ونقيس النتائج قبل التوسع.</div>
-        </div>
+            <div class="glass-panel feature-box amber">
+              <div class="feature-title">2. Gas Lift Allocation Engine</div>
+              <div class="feature-desc">AI models well response curves to solve: <em>"How to distribute limited injection gas across wells to maximize total oil (BOPD) at lowest gas cost?"</em></div>
+            </div>
 
-        <div class="step-box-item">
-          <div class="step-num-badge">٠٥</div>
-          <div class="step-title-text">خلّي الإنسان في الـ Loop</div>
-          <div class="step-desc-text">الـ AI يقدم Recommendation والمهندس يراجع ويوافق قبل التنفيذ.</div>
-        </div>
+            <div class="glass-panel feature-box">
+              <div class="feature-title">3. Aging Subsea Line Protection</div>
+              <div class="feature-desc">AI monitors acoustic vibration and pressure telemetry to detect corrosion thinning and micro-leaks in aging pipelines before emergency shutdowns.</div>
+            </div>
 
-        <div class="step-box-item">
-          <div class="step-num-badge">٠٦</div>
-          <div class="step-title-text">Security & Safety Checks</div>
-          <div class="step-desc-text">تحديد صلاحيات الوصول واختبار سيناريوهات الأخطاء والاختراق.</div>
-        </div>
+            <div class="glass-panel feature-box amber">
+              <div class="feature-title">4. Finding Overlooked Infill Oil</div>
+              <div class="feature-desc">Deep learning re-interprets historical 3D seismic and legacy well logs to pinpoint bypassed oil pockets in mature Gulf of Suez reservoirs.</div>
+            </div>
+          </div>
 
-        <div class="step-box-item">
-          <div class="step-num-badge">٠٧</div>
-          <div class="step-title-text">ضع نظام Fail-Safe</div>
-          <div class="step-desc-text">رجوع النظام للوضع الآمن تلقائياً مع إمكانية التدخل اليدوي الفوري.</div>
+          <div class="glass-panel" style="padding:10px 16px; border-left:4px solid var(--amber-primary); background:rgba(245,166,35,0.06);">
+            <div style="font-size:12.5px; font-weight:700; color:var(--text-main);">
+              🇪🇬 <strong>Field Realism:</strong> Builds upon validated machine learning research conducted on real GUPCO datasets to maximize barrel recovery safely.
+            </div>
+          </div>
         </div>
-
-        <div class="step-box-item">
-          <div class="step-num-badge">٠٨</div>
-          <div class="step-title-text">راقب الـ AI باستمرار</div>
-          <div class="step-desc-text">متابعة أداء الـ Model ورصد أي انخفاض في الدقة مع تغير البيانات.</div>
-        </div>
-
-        <div class="step-box-item">
-          <div class="step-num-badge">٠٩</div>
-          <div class="step-title-text">قِس الـ Business Value</div>
-          <div class="step-desc-text">قياس زيادة الإنتاج، تقليل التكلفة، وانخفاض ساعات التوقف.</div>
-        </div>
-
-        <div class="step-box-item" style="border-color:var(--amber-primary); background:rgba(245,166,35,0.06);">
-          <div class="step-num-badge" style="color:var(--amber-primary);">١٠</div>
-          <div class="step-title-text" style="color:var(--amber-primary);">وسّع التطبيق تدريجياً</div>
-          <div class="step-desc-text">بعد نجاح التجربة نتوسع من 10 آبار &larr; 50 &larr; 200 بئر.</div>
-        </div>
-      </div>
-
-      <!-- Visual Process Summary Bar -->
-      <div class="process-flow-bar">
-        <span class="process-node">Problem</span>
-        <span class="process-arrow">&larr;</span>
-        <span class="process-node">Data</span>
-        <span class="process-arrow">&larr;</span>
-        <span class="process-node">Test</span>
-        <span class="process-arrow">&larr;</span>
-        <span class="process-node">Pilot</span>
-        <span class="process-arrow">&larr;</span>
-        <span class="process-node">Human Review</span>
-        <span class="process-arrow">&larr;</span>
-        <span class="process-node">Secure</span>
-        <span class="process-arrow">&larr;</span>
-        <span class="process-node">Monitor</span>
-        <span class="process-arrow">&larr;</span>
-        <span class="process-node">Prove Value</span>
-        <span class="process-arrow">&larr;</span>
-        <span class="process-node" style="color:var(--amber-primary);">Scale</span>
       </div>
     </section>
 
-    <!-- ==================== SHARAIHA 08: CONCLUSION (WITH FULL ROADMAP) ==================== -->
+    <!-- ==================== SLIDE 08 (NEW 8): TECHNICAL HURDLES & OLD SYSTEMS ==================== -->
     <section class="slide" data-slide="8" id="slide-8">
       <div class="slide-header-meta">
-        <span class="slide-tag">الخاتمة والرؤية المستقبلية</span>
-        <span style="font-size:13px; color:var(--text-muted);">خارطة الطريق وسؤال الختام</span>
+        <span class="slide-tag">MODULE 08 // TECHNICAL BARRIERS</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">LEGACY SYSTEMS & DATA HURDLES</span>
+      </div>
+
+      <div class="grid-split-55-45">
+        <div>
+          <h2 class="slide-headline">
+            Technical Hurdles: <span class="highlight-amber">Dealing with Old Systems &amp; Data</span>
+          </h2>
+          <p class="slide-subheadline">
+            The biggest blocker to using AI is not the math — it is connecting to old equipment built decades ago.
+          </p>
+
+          <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:12px;">
+            <div class="glass-panel feature-box">
+              <div class="feature-title">
+                <span class="stat-tag-badge">73%</span> Outdated 1990s SCADA Systems
+              </div>
+              <div class="feature-desc">Older control rooms and software use outdated data formats that cannot easily talk to modern AI tools.</div>
+            </div>
+
+            <div class="glass-panel feature-box amber">
+              <div class="feature-title">
+                <span class="stat-tag-badge">39%</span> Incompatible Hardware
+              </div>
+              <div class="feature-desc">Of companies struggle to connect older field devices that were never built for live data streaming.</div>
+            </div>
+
+            <div class="glass-panel feature-box">
+              <div class="feature-title">Scattered &amp; Messy Data Silos</div>
+              <div class="feature-desc">Valuable drilling history and logs sit trapped in isolated spreadsheets, PDFs, and paper archives.</div>
+            </div>
+          </div>
+
+          <div class="glass-panel" style="padding:12px 16px; border-left:4px solid var(--cyan-primary); background:rgba(0,210,230,0.06);">
+            <div style="font-size:13.5px; font-weight:700; color:var(--text-main);">
+              🔧 <strong>The Practical Fix (Middleware Bridge):</strong> You don't need to replace old systems — build a simple software bridge (middleware) to connect old tools to AI safely.
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-visual-card">
+          <img src="assets/images/subsurface_seismic.jpg" alt="Legacy systems and data integration" loading="lazy" />
+          <div class="visual-overlay-badge">
+            <span class="visual-badge-title">Software Bridges &amp; Data Integration</span>
+            <span class="visual-badge-tag">MIDDLEWARE FIX</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 09: SAFE OPERATIONS & 3-LAYER SAFETY ==================== -->
+    <section class="slide" data-slide="9" id="slide-9">
+      <div class="slide-header-meta">
+        <span class="slide-tag">MODULE 09 // SAFETY &amp; CONTROL</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">THE 3-LAYER SAFETY SHIELD</span>
+      </div>
+
+      <div class="grid-split-45-55">
+        <div class="slide-visual-card">
+          <img src="assets/images/control_room.jpg" alt="Control room and human oversight" loading="lazy" />
+          <div class="visual-overlay-badge">
+            <span class="visual-badge-title">Human Oversight &amp; Control Room</span>
+            <span class="visual-badge-tag">HUMAN-IN-THE-LOOP</span>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="slide-headline">
+            Safe Operations: <span class="highlight-cyan">Keeping the Engineer in Control</span>
+          </h2>
+          <p class="slide-subheadline">
+            In high-risk petroleum operations, safety is non-negotiable. We protect the plant with a 3-layer safety system:
+          </p>
+
+          <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:12px;">
+            <div class="glass-panel feature-box danger">
+              <div class="feature-title">Layer 1: Clean Data Verification (Input Protection)</div>
+              <div class="feature-desc">Filter and check all sensor numbers first so fake or broken sensor signals never trick the AI into giving bad advice.</div>
+            </div>
+
+            <div class="glass-panel feature-box success">
+              <div class="feature-title">Layer 2: Human-in-the-Loop (Decision Protection)</div>
+              <div class="feature-desc">The AI only calculates and recommends. A qualified engineer must review and approve every single action before execution.</div>
+            </div>
+
+            <div class="glass-panel feature-box amber">
+              <div class="feature-title">Layer 3: Physical Emergency Shutdowns (Action Protection)</div>
+              <div class="feature-desc">Emergency shutdown (ESD) physical switches remain completely independent and manual, guaranteeing 100% plant safety.</div>
+            </div>
+          </div>
+
+          <div class="process-flow-bar">
+            <span class="process-node">Clean Sensor Data</span>
+            <span class="process-arrow">&rarr;</span>
+            <span class="process-node" style="color:var(--cyan-primary);">AI Suggestion</span>
+            <span class="process-arrow">&rarr;</span>
+            <span class="process-node" style="color:var(--amber-primary);">Engineer Approval</span>
+            <span class="process-arrow">&rarr;</span>
+            <span class="process-node" style="color:var(--success);">Safe Field Action</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 10: KEY PRINCIPLES FOR AI ADOPTION ==================== -->
+    <section class="slide" data-slide="10" id="slide-10">
+      <div class="slide-header-meta">
+        <span class="slide-tag">MODULE 10 // ADOPTION PRINCIPLES</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">PEOPLE, CULTURE &amp; PROCESS</span>
       </div>
 
       <h2 class="slide-headline">
-        الخاتمة: <span class="highlight-cyan">الإنسان + الذكاء الاصطناعي = قرارات أفضل</span>
+        Key Principles for <span class="highlight-cyan">Successful AI Adoption</span>
       </h2>
       <p class="slide-subheadline">
-        ابدأ صغيراً (PoC) &larr; أثبت القيمة الاقتصادية والأمان &larr; وسّع النطاق عبر منشآت وحقول الشركة.
+        Successful digital change is 20% technology and 80% people, training, and company culture.
       </p>
 
-      <div class="grid-split-45-55" style="margin-bottom:16px;">
+      <div class="grid-5" style="margin-bottom:16px;">
+        <div class="glass-panel feature-box">
+          <div class="feature-title" style="font-size:14px;">1. Real Business ROI</div>
+          <div class="feature-desc">Every AI project must target clear cost savings or barrel production gains.</div>
+        </div>
+
+        <div class="glass-panel feature-box">
+          <div class="feature-title" style="font-size:14px;">2. Core Operations</div>
+          <div class="feature-desc">Focus on Exploration, Drilling, Production, Maintenance, and Safety (HSE).</div>
+        </div>
+
+        <div class="glass-panel feature-box amber">
+          <div class="feature-title" style="font-size:14px;">3. Train Your Staff</div>
+          <div class="feature-desc">Train engineers and operators to comfortably use modern digital and AI tools.</div>
+        </div>
+
+        <div class="glass-panel feature-box amber">
+          <div class="feature-title" style="font-size:14px;">4. Human + AI Team</div>
+          <div class="feature-desc">Combine human field experience with fast machine computing power.</div>
+        </div>
+
+        <div class="glass-panel feature-box success">
+          <div class="feature-title" style="font-size:14px;">5. Data Culture</div>
+          <div class="feature-desc">Encourage teams to share clean data and remove barriers between departments.</div>
+        </div>
+      </div>
+
+      <div class="hero-flow-bar" style="margin-bottom:14px; justify-content:center;">
+        <span class="flow-step">Real Business Problem</span>
+        <span class="flow-arrow">&rarr;</span>
+        <span class="flow-step" style="color:var(--cyan-primary);">Trained Engineers</span>
+        <span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Clean Shared Data</span>
+        <span class="flow-arrow">&rarr;</span>
+        <span class="flow-step" style="color:var(--amber-primary);">Proven Long-Term Value</span>
+      </div>
+
+      <div class="glass-panel" style="padding:12px 18px; border-left:4px solid var(--amber-primary); background:rgba(245,166,35,0.06);">
+        <span style="font-size:13.5px; font-weight:700; color:var(--text-main);">
+          💡 Core Principle: Use AI to solve real problems, not just to show off new technology.
+        </span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 11: CONCLUSION & EXECUTIVE ROADMAP ==================== -->
+    <section class="slide" data-slide="11" id="slide-11">
+      <div class="slide-header-meta">
+        <span class="slide-tag">MODULE 11 // EXECUTIVE WRAP-UP</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">STRATEGIC TAKEAWAY</span>
+      </div>
+
+      <h2 class="slide-headline">
+        Strategic Conclusion: <span class="highlight-cyan">The Real Path Forward</span>
+      </h2>
+      <p class="slide-subheadline">
+        Start Small (Pilot) &rarr; Prove Value &amp; Safety &rarr; Scale Confidently Across the Company.
+      </p>
+
+      <div class="grid-split-45-55" style="margin-bottom:14px;">
         <!-- 3-Phase Roadmap Column -->
-        <div style="display:flex; flex-direction:column; gap:12px;">
-          <div class="glass-panel" style="padding:14px 18px; border-right:4px solid var(--cyan-primary);">
-            <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--cyan-primary); font-weight:700; margin-bottom:2px;">المرحلة ٠١</div>
-            <div style="font-weight:800; font-size:15px; color:var(--text-main); margin-bottom:4px;">١. ابدأ صغيراً (مشروع تجريبي PoC)</div>
-            <div style="font-size:12.5px; color:var(--text-muted); line-height:1.4;">اختيار مشكلة واضحة على مجموعة آبار محددة أو توربينة حرجة.</div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <div class="glass-panel" style="padding:12px 16px; border-left:4px solid var(--cyan-primary);">
+            <div style="font-family:var(--font-mono); font-size:11px; color:var(--cyan-primary); font-weight:700; margin-bottom:2px;">PHASE 01</div>
+            <div style="font-weight:800; font-size:14px; color:var(--text-main); margin-bottom:2px;">1. Start Small (Targeted Pilot)</div>
+            <div style="font-size:12px; color:var(--text-muted); line-height:1.4;">Pick a single clear problem on a small group of wells or one critical pump.</div>
           </div>
 
-          <div class="glass-panel" style="padding:14px 18px; border-right:4px solid var(--amber-primary);">
-            <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--amber-primary); font-weight:700; margin-bottom:2px;">المرحلة ٠٢</div>
-            <div style="font-weight:800; font-size:15px; color:var(--text-main); margin-bottom:4px;">٢. إثبات القيمة والأمان (Prove Value)</div>
-            <div style="font-size:12.5px; color:var(--text-muted); line-height:1.4;">قياس انخفاض ساعات التوقف وزيادة إنتاج الزيت تحت إشراف المهندس.</div>
+          <div class="glass-panel" style="padding:12px 16px; border-left:4px solid var(--amber-primary);">
+            <div style="font-family:var(--font-mono); font-size:11px; color:var(--amber-primary); font-weight:700; margin-bottom:2px;">PHASE 02</div>
+            <div style="font-weight:800; font-size:14px; color:var(--text-main); margin-bottom:2px;">2. Prove Value &amp; Safety</div>
+            <div style="font-size:12px; color:var(--text-muted); line-height:1.4;">Measure real savings, uptime gains, and engineer satisfaction under supervision.</div>
           </div>
 
-          <div class="glass-panel" style="padding:14px 18px; border-right:4px solid var(--success);">
-            <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--success); font-weight:700; margin-bottom:2px;">المرحلة ٠٣</div>
-            <div style="font-weight:800; font-size:15px; color:var(--text-main); margin-bottom:4px;">٣. توسيع النطاق (Scale Up)</div>
-            <div style="font-size:12.5px; color:var(--text-muted); line-height:1.4;">تعميم الحلول الناجحة على مستوى كافة حقول ومنشآت الشركة.</div>
+          <div class="glass-panel" style="padding:12px 16px; border-left:4px solid var(--success);">
+            <div style="font-family:var(--font-mono); font-size:11px; color:var(--success); font-weight:700; margin-bottom:2px;">PHASE 03</div>
+            <div style="font-weight:800; font-size:14px; color:var(--text-main); margin-bottom:2px;">3. Scale Up Confidently</div>
+            <div style="font-size:12px; color:var(--text-muted); line-height:1.4;">Roll out verified, high-return AI solutions across all company fields and assets.</div>
           </div>
         </div>
 
         <!-- Climax Box -->
-        <div class="glass-panel" style="padding:24px 28px; text-align:center; display:flex; flex-direction:column; justify-content:center; background:radial-gradient(circle at 50% 50%, rgba(0,210,230,0.12) 0%, rgba(14,29,36,0.95) 80%); border:1px solid var(--border-strong);">
-          <div style="font-family:var(--font-heading); font-size:12px; color:var(--text-muted); letter-spacing:1px; margin-bottom:8px; font-weight:700;">سؤال الختام التنفيذي</div>
+        <div class="glass-panel" style="padding:22px 24px; text-align:center; display:flex; flex-direction:column; justify-content:center; background:radial-gradient(circle at 50% 50%, rgba(0,210,230,0.12) 0%, rgba(14,29,36,0.95) 80%); border:1px solid var(--border-strong);">
+          <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--cyan-primary); letter-spacing:1px; margin-bottom:6px; font-weight:700;">
+            THE STRATEGIC EXECUTIVE QUESTION
+          </div>
           
-          <div style="font-size:16px; color:var(--text-muted); margin-bottom:4px;">السؤال الحقيقي لم يعد:</div>
-          <div style="font-family:var(--font-heading); font-size:clamp(19px, 2.2vw, 26px); font-weight:900; color:var(--cyan-primary); margin-bottom:12px;">
-            "هل يمكن استخدام الذكاء الاصطناعي في البترول؟" &mdash; <span style="color:#fff;">بالفعل يُستخدم.</span>
+          <div style="font-size:14.5px; color:var(--text-muted); margin-bottom:2px;">The question is no longer:</div>
+          <div style="font-family:var(--font-heading); font-size:clamp(17px, 1.8vw, 22px); font-weight:800; color:var(--text-main); margin-bottom:10px;">
+            "Can AI work in Oil &amp; Gas?" &mdash; <span style="color:var(--success);">Yes, already proven.</span>
           </div>
 
-          <div style="font-size:16px; color:var(--text-muted); margin-bottom:4px;">السؤال الحقيقي أصبح:</div>
-          <div style="font-family:var(--font-heading); font-size:clamp(17px, 2vw, 24px); font-weight:800; color:var(--amber-primary); margin-bottom:18px;">
-            "أين نستخدمه بأمان، واقتصادية، وفاعلية؟"
+          <div style="font-size:14.5px; color:var(--text-muted); margin-bottom:2px;">The real strategic question is:</div>
+          <div style="font-family:var(--font-heading); font-size:clamp(18px, 2vw, 24px); font-weight:800; color:var(--amber-primary); margin-bottom:14px;">
+            "Where will it create the greatest value safely and cost-effectively?"
           </div>
 
-          <div style="display:inline-flex; align-items:center; justify-content:center; gap:10px; background:rgba(0,0,0,0.45); padding:8px 18px; border-radius:var(--radius-full); border:1px solid var(--border-subtle); font-size:14px; font-weight:700; margin:0 auto;">
-            <span>خبرة المهندس</span>
+          <div style="display:inline-flex; align-items:center; justify-content:center; gap:8px; background:rgba(0,0,0,0.5); padding:8px 16px; border-radius:var(--radius-full); border:1px solid var(--border-subtle); font-size:13px; font-weight:700; margin:0 auto;">
+            <span>Engineer Experience</span>
             <span style="color:var(--cyan-primary); font-size:16px;">+</span>
-            <span>سرعة وقدرة الذكاء الاصطناعي</span>
+            <span>AI Computing Power</span>
             <span style="color:var(--amber-primary); font-size:16px;">=</span>
-            <span style="color:var(--success); font-size:15px;">قرارات تشغيلية أفضل وأكثر أماناً</span>
+            <span style="color:var(--success); font-size:13.5px;">Better, Safer, Cheaper Decisions</span>
           </div>
         </div>
       </div>
@@ -542,24 +739,24 @@
     <div class="progress-track" id="progressTrack"></div>
 
     <div class="nav-buttons-group">
-      <button class="nav-btn" id="prevBtn" title="الشريحة السابقة (السهم الأيمن)">
+      <button class="nav-btn" id="prevBtn" title="Previous Slide (Left Arrow)">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-          <polyline points="9 18 15 12 9 6" />
+          <polyline points="15 18 9 12 15 6" />
         </svg>
       </button>
 
       <div class="slide-dots-indicator" id="slideDots"></div>
 
-      <button class="nav-btn" id="nextBtn" title="الشريحة التالية (السهم الأيسر / المسافة)">
+      <button class="nav-btn" id="nextBtn" title="Next Slide (Right Arrow / Space)">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-          <polyline points="15 18 9 12 15 6" />
+          <polyline points="9 18 15 12 9 6" />
         </svg>
       </button>
     </div>
 
     <div>
-      <span style="font-size:12.5px; color:var(--text-muted); font-family:var(--font-heading);">
-        استخدم الأسهم <strong>&larr; &rarr;</strong> أو <strong>Space</strong> للتنقل &bull; <strong>P</strong> للملاحظات
+      <span style="font-size:12.5px; color:var(--text-muted); font-family:var(--font-sans);">
+        Use <strong>&larr; &rarr;</strong> or <strong>Space</strong> to navigate &bull; <strong>P</strong> for Notes &bull; <strong>O</strong> for Index
       </span>
     </div>
   </footer>
@@ -571,12 +768,12 @@
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
         </svg>
-        <span>نص الإلقاء للشريحة الحالية</span>
+        <span>Presenter Speaking Notes</span>
       </div>
-      <button class="drawer-close" id="drawerClose" title="إغلاق">&times;</button>
+      <button class="drawer-close" id="drawerClose" title="Close">&times;</button>
     </div>
     <div class="drawer-body" id="drawerBody">
-      <!-- Injected by app.js -->
+      <!-- Injected dynamically by app.js -->
     </div>
   </aside>
 
@@ -585,43 +782,12 @@
     <div class="overview-modal">
       <div class="modal-top">
         <div style="font-family:var(--font-heading); font-size:17px; font-weight:800; color:var(--text-main);">
-          فهرس شرائح العرض التقديمي
+          Presentation Slide Index
         </div>
         <button class="drawer-close" id="overviewClose">&times;</button>
       </div>
-      <div class="overview-grid">
-        <div class="overview-card current" data-slide="1">
-          <div class="overview-card-num">شريحة ٠١</div>
-          <div class="overview-card-title">١. المقدمة ومسار البيانات والقرار</div>
-        </div>
-        <div class="overview-card" data-slide="2">
-          <div class="overview-card-num">شريحة ٠٢</div>
-          <div class="overview-card-title">٢. التكلفة العالية وازاي هنقللها</div>
-        </div>
-        <div class="overview-card" data-slide="3">
-          <div class="overview-card-num">شريحة ٠٣</div>
-          <div class="overview-card-title">٣. التطبيقات العملية في الشركات العالمية</div>
-        </div>
-        <div class="overview-card" data-slide="4">
-          <div class="overview-card-num">شريحة ٠٤</div>
-          <div class="overview-card-title">٤. التطبيق في مصر: جابكو بخليج السويس</div>
-        </div>
-        <div class="overview-card" data-slide="5">
-          <div class="overview-card-num">شريحة ٠٥</div>
-          <div class="overview-card-title">٥. الصعوبات التقنية وجودة البيانات</div>
-        </div>
-        <div class="overview-card" data-slide="6">
-          <div class="overview-card-num">شريحة ٠٦</div>
-          <div class="overview-card-title">٦. الأمن السيبراني والإنسان في حلقة القرار</div>
-        </div>
-        <div class="overview-card" data-slide="7">
-          <div class="overview-card-num">شريحة ٠٧</div>
-          <div class="overview-card-title">٧. خطوات إدخال الـ AI بشكل آمن (الـ 10 خطوات)</div>
-        </div>
-        <div class="overview-card" data-slide="8">
-          <div class="overview-card-num">شريحة ٠٨</div>
-          <div class="overview-card-title">٨. الخاتمة وسؤال الختام الحقيقي</div>
-        </div>
+      <div class="overview-grid" id="overviewGrid">
+        <!-- Injected dynamically by app.js -->
       </div>
     </div>
   </div>

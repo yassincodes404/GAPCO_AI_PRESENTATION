@@ -1,6 +1,6 @@
 /* ==========================================================================
    OIL & GAS INDUSTRIAL AI PRESENTATION CONTROLLER
-   Clean Arabic Presentation Engine (8 Focused Modules)
+   Clean English Presentation Engine (11 Interactive Modules)
    ========================================================================== */
 
 (function () {
@@ -8,7 +8,7 @@
 
   const state = {
     currentSlide: 1,
-    totalSlides: 8,
+    totalSlides: 11,
     mode: 'deck',
     notesOpen: false,
     overviewOpen: false,
@@ -17,80 +17,131 @@
     audioCtx: null
   };
 
-  // Arabic Presenter Speaking Scripts
+  // English Slide Metadata for Overview Grid
+  const slideDirectory = [
+    { num: 1, tag: "01", title: "The Big Question — Can AI Be Used in Petroleum?" },
+    { num: 2, tag: "02", title: "How to Get Real Value (5-Step Roadmap)" },
+    { num: 3, tag: "03", title: "When AI Costs More Than It Saves (Case Studies)" },
+    { num: 4, tag: "04", title: "Model Selection — Right Model for the Task" },
+    { num: 5, tag: "05", title: "Optimization — Getting Top Results at Low Cost" },
+    { num: 6, tag: "06", title: "Real-World Proof — AI in Global Oil Companies" },
+    { num: 7, tag: "07", title: "Local Case Study — AI for GUPCO & Mature Fields" },
+    { num: 8, tag: "08", title: "Technical Hurdles — Old Systems & Messy Data" },
+    { num: 9, tag: "09", title: "Safe Operations — The 3-Layer Safety Shield" },
+    { num: 10, tag: "10", title: "Key Principles for Successful AI Adoption" },
+    { num: 11, tag: "11", title: "Strategic Conclusion — The Real Path Forward" }
+  ];
+
+  // English Presenter Speaking Scripts (Simple, conversational, and direct)
   const presenterScripts = {
     1: `
-      <strong>١. المقدمة:</strong>
-      <p>قطاع البترول بيعتمد على كميات ضخمة جداً من البيانات، سواء بيانات الإنتاج، الآبار، الحساسات، أو العمليات اليومية.</p>
-      <p>التحدي الحقيقي: ازاي نحلل البيانات دي ونطلع منها رؤى وقرارات أسرع وأدق.</p>
-      <p style="color:var(--amber-primary); font-weight:bold;">الرسالة الأساسية: الذكاء الاصطناعي أداة لدعم القرار ومساعدة المهندس، وليس بديلاً عنه.</p>
+      <strong>Module 1 — The Big Question: Can AI Be Used in Petroleum?</strong>
+      <p>Every day, oil fields produce massive amounts of sensor and production numbers. But having lots of data doesn't mean anything unless we can turn it into fast, smart decisions.</p>
+      <p>The real question is: Can AI help engineers work faster, safer, and cheaper without replacing human expertise?</p>
+      <p style="color:var(--cyan-primary); font-weight:bold;">Core Message: AI is an assistant for the engineer, not a replacement.</p>
     `,
     2: `
-      <strong>٢. موضوع التكلفة العالية وازاي هنقللها:</strong>
-      <p>في النهاية هدفنا الأساسي هو البزنس (زيادة إنتاج، تقليل تكلفة، أو تقليل أعطال).</p>
-      <p>استخدام AI بدون تحكم في التكلفة ممكن يتحول لمشكلة في حد ذاته.</p>
-      <p style="color:var(--amber-primary); font-weight:bold;">الحل: مش لازم نستخدم أكبر وأغلى Model لكل حاجة، نستخدم Models مخصصة ومناسبة لكل مهمة لتقليل التكلفة وتحقيق أعلى عائد.</p>
+      <strong>Module 2 — How to Get Real Value from AI:</strong>
+      <p>We shouldn't use AI just because it is new. We follow 5 simple steps:</p>
+      <ol>
+        <li><strong>Pick a Real Problem:</strong> Start with a costly issue like pump breakdown or gas loss.</li>
+        <li><strong>Use Good Data:</strong> Make sure sensor readings are clean and verified.</li>
+        <li><strong>Test a Small Pilot:</strong> Try it on only 1 or 2 wells first.</li>
+        <li><strong>Track Results:</strong> Measure real savings in money, production, and uptime.</li>
+        <li><strong>Scale Up:</strong> Expand only solutions that proved their value.</li>
+      </ol>
+      <p style="color:var(--amber-primary); font-weight:bold;">Guiding Rule: Start Small &rarr; Prove Value &rarr; Scale Up.</p>
     `,
     3: `
-      <strong>٣. التطبيقات العملية في شركات البترول العالمية:</strong>
-      <p>أمثلة واقعية على شركات بتستعمل الذكاء الاصطناعي فعلياً:</p>
+      <strong>Module 3 — When AI Costs More Than It Saves:</strong>
+      <p>AI is powerful, but if you don't control how much people use it, it will quickly burn your budget:</p>
       <ul>
-        <li><strong>Shell:</strong> التنبؤ بأعطال المضخات بالمنصات البحرية قبل حدوثها.</li>
-        <li><strong>BP:</strong> تقليل وقت تخطيط مسار الآبار واستكشاف آلاف السيناريوهات.</li>
-        <li><strong>Chevron:</strong> مساعدة الجيولوجيين في قراءة واستخلاص البيانات السيزمية وسجلات الآبار.</li>
-        <li><strong>ADNOC:</strong> التحكم الذاتي في حقن غاز الرفع بالبحر لتوفير الغاز وزيادة الكفاءة.</li>
+        <li><strong>Microsoft:</strong> Stopped direct licenses for Claude Code because tool costs became unsustainable.</li>
+        <li><strong>Uber:</strong> Burned its entire annual 2026 AI coding budget in just 4 months due to unmonitored automated tasks.</li>
       </ul>
+      <p style="color:var(--danger); font-weight:bold;">The Warning: AI without cost control quickly becomes a money drain.</p>
     `,
     4: `
-      <strong>٤. التطبيق العملي في مصر — شركة جابكو (GUPCO):</strong>
-      <p>خليج السويس مليان أصول بحرية ناضجة وتحديات حقيقية يقدر الـ AI يساعد فيها:</p>
+      <strong>Module 4 — Not Every Task Needs the Smartest Model:</strong>
+      <p>Don't use an expensive super-model for simple daily work:</p>
       <ul>
-        <li><strong>سلامة الآبار (Well Integrity):</strong> تقييم ومراقبة ضغوط الآبار وتحديد درجات الخطورة.</li>
-        <li><strong>تحسين الرفع بالغاز (Gas Lift):</strong> توزيع الغاز المحدود بين الآبار لتعظيم إنتاج الزيت.</li>
-        <li><strong>البنية التحتية المتقادمة:</strong> رصد التآكل ومؤشرات الأعطال بالأنابيب والمنشآت.</li>
-        <li><strong>زيادة إنتاج الحقول الناضجة:</strong> تحليل البيانات لإيجاد أفضل فرص الحفر.</li>
+        <li><strong>Small & Fast Models:</strong> Very cheap; perfect for reading sensor numbers, file conversions, and quick lookups.</li>
+        <li><strong>Medium Models:</strong> Moderate cost; great for writing shift reports and summarizing maintenance logs.</li>
+        <li><strong>Big Frontier Models:</strong> Expensive; keep them only for hard geological studies and complex field simulations.</li>
       </ul>
+      <p style="color:var(--cyan-primary); font-weight:bold;">Rule: "The right model for the task, not the strongest model for every task."</p>
     `,
     5: `
-      <strong>٥. الصعوبات والتحديات التقنية:</strong>
-      <p>ليه مش سهل نطبق AI في كل العمليات فوراً؟</p>
+      <strong>Module 5 — Optimization: Getting Top Results at Low Cost:</strong>
+      <p>You can get 95% of top performance at a fraction of the cost with simple techniques:</p>
       <ul>
-        <li><strong>الأنظمة القديمة (Legacy Systems):</strong> أنظمة SCADA وPLCs مختلفة وغير متوافقة.</li>
-        <li><strong>جودة البيانات (Data Quality):</strong> بيانات ناقصة أو غير دقيقة تعني قرارات خاطئة (Garbage In &rarr; Garbage Out).</li>
-        <li><strong>الحل:</strong> بناء طبقة بيانات صناعية موحدة ونظيفة قبل بناء الموديل.</li>
+        <li><strong>Cut Extra Text:</strong> Send only the exact sensor numbers needed.</li>
+        <li><strong>Stop Loops:</strong> Put strict retry limits so automated tools never get stuck running forever.</li>
+        <li><strong>Cache Answers:</strong> Save answers for common daily questions so you don't pay twice.</li>
+        <li><strong>Set Budgets:</strong> Give each department a clear monthly spending cap.</li>
       </ul>
     `,
     6: `
-      <strong>٦. الأمن السيبراني والإنسان في حلقة القرار:</strong>
-      <p>لما الـ AI يقترب من التحكم في صمامات الغاز والنفط، تظهر خطورة التلاعب بالبيانات أو تزييف قراءات الحساسات.</p>
-      <p style="color:var(--amber-primary); font-weight:bold;">الحل: الإنسان في حلقة القرار (Human-in-the-Loop) &mdash; الـ AI يوصي ويقترح، والمهندس يراجع ويعتمد القرار النهائي، مع وجود حواجز أمان ميكانيكية مستقلة.</p>
+      <strong>Module 6 — Proven Applications: What Energy Majors Do Today:</strong>
+      <p>AI is already in active production across global operators:</p>
+      <ul>
+        <li><strong>Shell:</strong> Spots 70% of pump failures early on the Perdido deepwater platform from heat and vibration trends.</li>
+        <li><strong>BP:</strong> Reduced well planning simulation time by 90% in Azerbaijan.</li>
+        <li><strong>Chevron:</strong> Uses AI to search decades of geological and seismic archives in minutes.</li>
+        <li><strong>ADNOC:</strong> Uses RoboWell AI to autonomously adjust gas lift, improving gas efficiency by 30%.</li>
+      </ul>
+      <p style="color:var(--cyan-primary); font-weight:bold;">The Logical Step: If global leaders prove AI works in maintenance, gas lift, and geology &mdash; how do we apply this directly to mature assets in Egypt?</p>
     `,
     7: `
-      <strong>٧. خطوات إدخال الـ AI في شركة بترول بشكل آمن:</strong>
-      <p>الخارطة العملية ذات الـ 10 خطوات:</p>
-      <ol>
-        <li>حدد المشكلة (واضحة وبدون تعقيد).</li>
-        <li>تأكد من وجود Data جيدة ونظيفة.</li>
-        <li>اختبر الـ AI على بيانات تاريخية.</li>
-        <li>ابدأ بـ Pilot تجريبي صغير.</li>
-        <li>خلّي الإنسان في الـ Loop لمراجعة التوصيات.</li>
-        <li>اعمل Security & Safety Checks.</li>
-        <li>ضع نظام Fail-Safe يرجع للوضع الآمن لو حدث خلل.</li>
-        <li>راقب الـ AI باستمرار لمنع انخفاض الدقة.</li>
-        <li>قِس الـ Business Value والأثر الفعلي.</li>
-        <li>وسّع التطبيق تدريجياً (من 10 آبار إلى 50 ثم 200).</li>
-      </ol>
-      <p style="color:var(--cyan-primary); font-weight:bold;">الخلاصة: Start Small &rarr; Prove Value &rarr; Scale Safely</p>
+      <strong>Module 7 — Local Case Study: Real AI Opportunities for GUPCO:</strong>
+      <p>GUPCO operates mature brownfields in the Gulf of Suez with decades of operational data. AI solves 4 real field problems:</p>
+      <ul>
+        <li><strong>Well Integrity Risk Scoring:</strong> Machine learning models evaluate wellhead pressures and annulus buildup to give each artificial lift well a dynamic risk score (Low/Medium/High) so maintenance teams fix dangerous wells before leaks occur.</li>
+        <li><strong>Gas Lift Allocation Engine:</strong> AI solves the optimization problem: distributing limited injection gas across wells to maximize total oil barrels (BOPD) at lowest gas cost.</li>
+        <li><strong>Aging Subsea Line Protection:</strong> AI monitors acoustic vibration and pressure telemetry to detect corrosion thinning and micro-leaks early.</li>
+        <li><strong>Finding Overlooked Infill Oil:</strong> Deep learning re-interprets historical 3D seismic and legacy well logs to find bypassed oil reservoirs.</li>
+      </ul>
+      <p style="color:var(--amber-primary); font-weight:bold;">Field Realism: Built upon validated machine learning research on real GUPCO datasets.</p>
     `,
     8: `
-      <strong>٨. الخاتمة وسؤال الختام الحقيقي:</strong>
-      <p>السؤال الحقيقي لم يعد: هل يمكن استخدام الذكاء الاصطناعي في البترول؟</p>
-      <p style="color:var(--amber-primary); font-size:15px; font-weight:bold;">السؤال الحقيقي: أين نستخدمه بأمان، واقتصادية، وفاعلية؟</p>
-      <p>الخلاصة: خبرة المهندس + سرعة وقدرة الذكاء الاصطناعي = قرارات تشغيلية أفضل وأكثر أماناً.</p>
+      <strong>Module 8 — Technical Hurdles: Old Systems & Messy Data:</strong>
+      <p>The main obstacle isn't the AI algorithm — it's connecting to equipment built in the 1990s:</p>
+      <ul>
+        <li><strong>73% of Clients:</strong> Run older SCADA and ERP software with outdated data formats.</li>
+        <li><strong>39% of Clients:</strong> Struggle with field hardware that was never built for live streaming.</li>
+        <li><strong>Data Silos:</strong> Crucial well logs sit trapped in isolated spreadsheets and paper reports.</li>
+        <li><strong>The Fix:</strong> Build a simple software bridge (middleware) to connect old systems to AI safely without replacing everything.</li>
+      </ul>
+    `,
+    9: `
+      <strong>Module 9 — Safe Operations: The 3-Layer Safety Shield:</strong>
+      <p>How do we keep operations 100% safe when using AI? Through 3 connected layers:</p>
+      <ul>
+        <li><strong>Layer 1 (Data Verification):</strong> Check incoming sensor data first so bad signals never mislead the AI.</li>
+        <li><strong>Layer 2 (Engineer Approval):</strong> AI only recommends; the engineer must review and approve before anything happens.</li>
+        <li><strong>Layer 3 (Physical ESD):</strong> Emergency shutdown switches remain completely manual and independent.</li>
+      </ul>
+      <p style="color:var(--success); font-weight:bold;">Summary: Clean Data In &rarr; AI Suggestion &rarr; Engineer Approval &rarr; Safe Action.</p>
+    `,
+    10: `
+      <strong>Module 10 — Key Principles for Successful AI Adoption:</strong>
+      <p>Digital transformation is 20% technology and 80% people and training:</p>
+      <ul>
+        <li>Always focus on problems with clear cost savings or extra oil production.</li>
+        <li>Apply AI in core areas: Exploration, Drilling, Production, Maintenance, and HSE.</li>
+        <li>Train engineers and technicians on digital workflows.</li>
+        <li>Combine human field experience with machine computing power.</li>
+      </ul>
+    `,
+    11: `
+      <strong>Module 11 — Strategic Conclusion: The Real Path Forward:</strong>
+      <p>The proven path: <strong>Start Small &rarr; Prove Value &rarr; Scale Up.</strong></p>
+      <p style="color:var(--cyan-primary); font-size:15px; font-weight:bold;">The question is no longer "Can AI work in Oil & Gas?" &mdash; it already does.</p>
+      <p style="color:var(--amber-primary); font-weight:bold;">The real question: "Where will it create the greatest value safely and cost-effectively?"</p>
     `
   };
 
-  // Text-To-Speech Reader
+  // Text-To-Speech Reader (English)
   function readAloudCurrentSlide() {
     if (!('speechSynthesis' in window)) return;
 
@@ -108,8 +159,8 @@
     const cleanText = tempDiv.textContent || tempDiv.innerText || '';
 
     const utterance = new SpeechSynthesisUtterance(cleanText);
-    utterance.lang = 'ar-SA';
-    utterance.rate = 0.95;
+    utterance.lang = 'en-US';
+    utterance.rate = 1.0;
 
     utterance.onstart = () => {
       state.isSpeaking = true;
@@ -129,7 +180,7 @@
     voiceBtns.forEach(btn => {
       btn.classList.toggle('active', isPlaying);
       const span = btn.querySelector('span');
-      if (span) span.textContent = isPlaying ? 'إيقاف الصوت' : 'استمع للشرح';
+      if (span) span.textContent = isPlaying ? 'Stop Voice' : 'Voice Narration';
     });
   }
 
@@ -166,7 +217,7 @@
 
     history.replaceState(null, null, `#${index}`);
 
-    if (playAudio) playTone(440 + index * 25);
+    if (playAudio) playTone(440 + index * 20);
   }
 
   function nextSlide() {
@@ -207,7 +258,7 @@
   function updatePresenterNotes() {
     const body = document.getElementById('drawerBody');
     if (body) {
-      body.innerHTML = presenterScripts[state.currentSlide] || '<p>لا توجد ملاحظات لهذه الشريحة.</p>';
+      body.innerHTML = presenterScripts[state.currentSlide] || '<p>No speaking notes available for this slide.</p>';
     }
   }
 
@@ -245,8 +296,8 @@
     const modeBtn = document.getElementById('modeToggleBtn');
     if (modeBtn) {
       modeBtn.innerHTML = state.mode === 'deck'
-        ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg> <span>عرض التمرير</span>`
-        : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg> <span>عرض الشرائح</span>`;
+        ? `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg> <span>Scroll View</span>`
+        : `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg> <span>Deck View</span>`;
     }
 
     goToSlide(state.currentSlide, false);
@@ -285,13 +336,13 @@
       if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return;
 
       switch (e.key) {
-        case 'ArrowLeft':
+        case 'ArrowRight':
         case 'PageDown':
         case ' ':
           e.preventDefault();
           nextSlide();
           break;
-        case 'ArrowRight':
+        case 'ArrowLeft':
         case 'PageUp':
           e.preventDefault();
           prevSlide();
@@ -306,31 +357,26 @@
           break;
         case 'p':
         case 'P':
-        case 'ح':
           e.preventDefault();
           toggleNotes();
           break;
         case 'v':
         case 'V':
-        case 'ر':
           e.preventDefault();
           readAloudCurrentSlide();
           break;
         case 'o':
         case 'O':
-        case 'خ':
           e.preventDefault();
           toggleOverview();
           break;
         case 'f':
         case 'F':
-        case 'ب':
           e.preventDefault();
           toggleFullscreen();
           break;
         case 'm':
         case 'M':
-        case 'ة':
           e.preventDefault();
           toggleMode();
           break;
@@ -339,27 +385,55 @@
           if (state.notesOpen) toggleNotes();
           break;
         default:
-          if (e.key >= '1' && e.key <= '8') {
+          if (e.key >= '1' && e.key <= '9') {
             goToSlide(parseInt(e.key, 10));
+          } else if (e.key === '0') {
+            goToSlide(10);
+          } else if (e.key === '-' || e.key === '_') {
+            goToSlide(11);
           }
           break;
       }
     });
   }
 
-  function init() {
+  function buildSlideDots() {
     const dotsContainer = document.getElementById('slideDots');
-    if (dotsContainer) {
-      dotsContainer.innerHTML = '';
-      for (let i = 1; i <= state.totalSlides; i++) {
-        const dot = document.createElement('div');
-        dot.className = `dot-indicator ${i === 1 ? 'active' : ''}`;
-        dot.dataset.slide = i;
-        dot.title = `الشريحة ${i}`;
-        dot.addEventListener('click', () => goToSlide(i));
-        dotsContainer.appendChild(dot);
-      }
+    if (!dotsContainer) return;
+    dotsContainer.innerHTML = '';
+    for (let i = 1; i <= state.totalSlides; i++) {
+      const dot = document.createElement('div');
+      dot.className = `dot-indicator ${i === 1 ? 'active' : ''}`;
+      dot.dataset.slide = i;
+      dot.title = `Slide ${i} of ${state.totalSlides}`;
+      dot.addEventListener('click', () => goToSlide(i));
+      dotsContainer.appendChild(dot);
     }
+  }
+
+  function buildOverviewGrid() {
+    const grid = document.getElementById('overviewGrid');
+    if (!grid) return;
+    grid.innerHTML = '';
+    slideDirectory.forEach(item => {
+      const card = document.createElement('div');
+      card.className = `overview-card ${item.num === 1 ? 'current' : ''}`;
+      card.dataset.slide = item.num;
+      card.innerHTML = `
+        <div class="overview-card-num">SLIDE ${String(item.num).padStart(2, '0')}</div>
+        <div class="overview-card-title">${item.title}</div>
+      `;
+      card.addEventListener('click', () => {
+        goToSlide(item.num);
+        toggleOverview();
+      });
+      grid.appendChild(card);
+    });
+  }
+
+  function init() {
+    buildSlideDots();
+    buildOverviewGrid();
 
     const prevBtn = document.getElementById('prevBtn');
     const nextBtn = document.getElementById('nextBtn');
@@ -382,15 +456,6 @@
 
     const overviewClose = document.getElementById('overviewClose');
     if (overviewClose) overviewClose.addEventListener('click', toggleOverview);
-
-    const overviewCards = document.querySelectorAll('.overview-card');
-    overviewCards.forEach((card) => {
-      card.addEventListener('click', () => {
-        const idx = parseInt(card.dataset.slide, 10);
-        goToSlide(idx);
-        toggleOverview();
-      });
-    });
 
     initKeyboard();
 
