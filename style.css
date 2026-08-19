@@ -598,6 +598,145 @@ body.mode-scroll .slide {
   font-weight: bold;
 }
 
+/* Tech Tags & Flow Badges (Slide 6 & 7) */
+.tech-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: var(--radius-sm);
+  background: rgba(0, 210, 230, 0.1);
+  color: var(--cyan-primary);
+  border: 1px solid rgba(0, 210, 230, 0.25);
+  margin-bottom: 4px;
+  width: fit-content;
+}
+
+.tech-tag.amber {
+  background: rgba(245, 166, 35, 0.1);
+  color: var(--amber-primary);
+  border-color: rgba(245, 166, 35, 0.25);
+}
+
+.tech-tag.purple {
+  background: rgba(168, 85, 247, 0.1);
+  color: #c084fc;
+  border-color: rgba(168, 85, 247, 0.25);
+}
+
+.tech-tag.green {
+  background: rgba(82, 196, 26, 0.1);
+  color: var(--success);
+  border-color: rgba(82, 196, 26, 0.25);
+}
+
+.flow-chain {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  background: rgba(0, 0, 0, 0.4);
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  margin-top: 5px;
+  flex-wrap: wrap;
+  width: fit-content;
+}
+
+.flow-chain span.highlight {
+  color: var(--cyan-primary);
+  font-weight: 700;
+}
+
+.flow-chain span.arrow {
+  color: var(--amber-primary);
+  font-weight: bold;
+}
+
+/* Tech Definition Box (Bottom of Slide 7) */
+.tech-defs-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  background: rgba(6, 14, 18, 0.9);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  margin-top: 8px;
+}
+
+.tech-def-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tech-def-term {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--cyan-primary);
+}
+
+.tech-def-desc {
+  font-size: 10.5px;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+/* Old System vs. New System Comparison (Slide 8) */
+.comparison-card {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+}
+
+.comparison-card.danger {
+  border-top: 3px solid var(--danger);
+}
+
+.comparison-card.success {
+  border-top: 3px solid var(--success);
+}
+
+.comp-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.comp-list li {
+  font-size: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  line-height: 1.35;
+  color: var(--text-muted);
+}
+
+.comp-list.danger li::before {
+  content: '✕';
+  color: var(--danger);
+  font-weight: 900;
+}
+
+.comp-list.success li::before {
+  content: '✓';
+  color: var(--success);
+  font-weight: 900;
+}
+
 /* Stat Box (Slide 6) */
 .stat-tag-badge {
   display: inline-flex;

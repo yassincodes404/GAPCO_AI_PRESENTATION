@@ -24,9 +24,9 @@
     { num: 3, tag: "03", title: "When AI Costs More Than It Saves (Case Studies)" },
     { num: 4, tag: "04", title: "Model Selection — Right Model for the Task" },
     { num: 5, tag: "05", title: "Optimization — Getting Top Results at Low Cost" },
-    { num: 6, tag: "06", title: "Real-World Proof — AI in Global Oil Companies" },
-    { num: 7, tag: "07", title: "Local Case Study — AI for GUPCO & Mature Fields" },
-    { num: 8, tag: "08", title: "Technical Hurdles — Old Systems & Messy Data" },
+    { num: 6, tag: "06", title: "Real-World AI Applications (Global Benchmarks)" },
+    { num: 7, tag: "07", title: "AI Opportunities for GUPCO (Potential Roadmap)" },
+    { num: 8, tag: "08", title: "Technical Hurdles — Old Systems vs. New AI" },
     { num: 9, tag: "09", title: "Safe Operations — The 3-Layer Safety Shield" },
     { num: 10, tag: "10", title: "Key Principles for Successful AI Adoption" },
     { num: 11, tag: "11", title: "Strategic Conclusion — The Real Path Forward" }
@@ -82,35 +82,35 @@
       </ul>
     `,
     6: `
-      <strong>Module 6 — Proven Applications: What Energy Majors Do Today:</strong>
-      <p>AI is already in active production across global operators:</p>
+      <strong>Module 6 — Real-World AI Applications:</strong>
+      <p>Global leaders show AI advancing through 4 clear technology stages:</p>
       <ul>
-        <li><strong>Shell:</strong> Spots 70% of pump failures early on the Perdido deepwater platform from heat and vibration trends.</li>
-        <li><strong>BP:</strong> Reduced well planning simulation time by 90% in Azerbaijan.</li>
-        <li><strong>Chevron:</strong> Uses AI to search decades of geological and seismic archives in minutes.</li>
-        <li><strong>ADNOC:</strong> Uses RoboWell AI to autonomously adjust gas lift, improving gas efficiency by 30%.</li>
+        <li><strong>1. Predictive Maintenance (ML + Anomaly Detection):</strong> AI learns from sensor trends to predict failures. <em>Example: Shell predicted ~70% of pump disruptions early.</em></li>
+        <li><strong>2. Engineering Knowledge Assistant (LLM + RAG):</strong> Searches company docs, reports, and records before answering. <em>Example: Chevron / Aramco.</em></li>
+        <li><strong>3. Production Optimization (RL + Optimization):</strong> Finds optimal operating strategies. <em>Example: Aramco Fadhili Gas Plant amine/steam & power reduction.</em></li>
+        <li><strong>4. Autonomous Operations (AI Agents + Control):</strong> Analyzes live data and executes safe actions. <em>Example: ADNOC RoboWell (30% gas-lift optimization).</em></li>
       </ul>
-      <p style="color:var(--cyan-primary); font-weight:bold;">The Logical Step: If global leaders prove AI works in maintenance, gas lift, and geology &mdash; how do we apply this directly to mature assets in Egypt?</p>
+      <p style="color:var(--cyan-primary); font-weight:bold;">Evolution: Prediction &rarr; Understanding &rarr; Optimization &rarr; Action</p>
     `,
     7: `
-      <strong>Module 7 — Local Case Study: Real AI Opportunities for GUPCO:</strong>
-      <p>GUPCO operates mature brownfields in the Gulf of Suez with decades of operational data. AI solves 4 real field problems:</p>
+      <strong>Module 7 — AI Opportunities for GUPCO (How GUPCO Could Implement AI):</strong>
+      <p>A practical potential implementation roadmap tailored for mature Gulf of Suez assets:</p>
       <ul>
-        <li><strong>Well Integrity Risk Scoring:</strong> Machine learning models evaluate wellhead pressures and annulus buildup to give each artificial lift well a dynamic risk score (Low/Medium/High) so maintenance teams fix dangerous wells before leaks occur.</li>
-        <li><strong>Gas Lift Allocation Engine:</strong> AI solves the optimization problem: distributing limited injection gas across wells to maximize total oil barrels (BOPD) at lowest gas cost.</li>
-        <li><strong>Aging Subsea Line Protection:</strong> AI monitors acoustic vibration and pressure telemetry to detect corrosion thinning and micro-leaks early.</li>
-        <li><strong>Finding Overlooked Infill Oil:</strong> Deep learning re-interprets historical 3D seismic and legacy well logs to find bypassed oil reservoirs.</li>
+        <li><strong>1. Maintenance Copilot (LLM + RAG):</strong> Connect to manuals, failure logs, and history for fast troubleshooting.</li>
+        <li><strong>2. Predictive Maintenance (Time-Series ML):</strong> Use sensor telemetry (pressure, temp, vibration) to cut unplanned downtime.</li>
+        <li><strong>3. Gas Lift Optimization (ML + Optimization):</strong> Allocate limited lift gas across wells to produce more oil with less gas.</li>
+        <li><strong>4. AI-Assisted Simulation (LLM + Agent + MCP):</strong> Allow AI Agents to connect with simulation tools to run rapid scenario tests.</li>
+        <li><strong>5. Seismic & Reservoir Analysis (Deep Learning):</strong> Analyze seismic data and well logs for better reservoir characterization.</li>
       </ul>
-      <p style="color:var(--amber-primary); font-weight:bold;">Field Realism: Built upon validated machine learning research on real GUPCO datasets.</p>
+      <p style="color:var(--amber-primary); font-weight:bold;">Key Tools: RAG, MCP, AI Agents, Digital Twin, Reinforcement Learning.</p>
     `,
     8: `
-      <strong>Module 8 — Technical Hurdles: Old Systems & Messy Data:</strong>
-      <p>The main obstacle isn't the AI algorithm — it's connecting to equipment built in the 1990s:</p>
+      <strong>Module 8 — Technical Hurdles: Old Systems vs. New AI:</strong>
+      <p>Comparing the legacy infrastructure to the modern AI system:</p>
       <ul>
-        <li><strong>73% of Clients:</strong> Run older SCADA and ERP software with outdated data formats.</li>
-        <li><strong>39% of Clients:</strong> Struggle with field hardware that was never built for live streaming.</li>
-        <li><strong>Data Silos:</strong> Crucial well logs sit trapped in isolated spreadsheets and paper reports.</li>
-        <li><strong>The Fix:</strong> Build a simple software bridge (middleware) to connect old systems to AI safely without replacing everything.</li>
+        <li><strong>Old System Disadvantages:</strong> Slow data processing, incompatible with modern AI, no real-time monitoring, high maintenance cost, weak cybersecurity, and data scattered in paper/Excel/PDFs.</li>
+        <li><strong>New System (AI) Advantages:</strong> Predicts failure before it happens, fast big data analysis, lower costs via less downtime, data-driven decisions, and 24/7 continuous monitoring.</li>
+        <li><strong>The Fix:</strong> Build a lightweight middleware software bridge to connect old tools to AI safely without full replacement.</li>
       </ul>
     `,
     9: `

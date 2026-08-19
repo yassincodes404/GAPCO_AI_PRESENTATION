@@ -10,7 +10,7 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23071014'/><circle cx='50' cy='50' r='30' stroke='%2300d2e6' stroke-width='6' fill='none'/><polygon points='50,25 70,65 30,65' fill='%23f5a623'/></svg>" />
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=2.1" />
+  <link rel="stylesheet" href="style.css?v=2.2" />
 </head>
 <body class="mode-deck">
 
@@ -393,166 +393,255 @@
       </div>
     </section>
 
-    <!-- ==================== SLIDE 06: PROVEN GLOBAL APPLICATIONS ==================== -->
+    <!-- ==================== SLIDE 06: REAL-WORLD AI APPLICATIONS ==================== -->
     <section class="slide" data-slide="6" id="slide-6">
       <div class="slide-header-meta">
-        <span class="slide-tag">MODULE 06 // GLOBAL PROOF</span>
-        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">GLOBAL INDUSTRY BENCHMARKS</span>
+        <span class="slide-tag">MODULE 06 // GLOBAL INDUSTRY BENCHMARKS</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">WHAT ENERGY MAJORS DO TODAY</span>
       </div>
 
       <div class="grid-split-45-55">
         <div class="slide-visual-card">
-          <img src="assets/images/shell_subsea.jpg" alt="Predictive maintenance and subsea operations" loading="lazy" />
+          <img src="assets/images/shell_subsea.jpg" alt="Predictive maintenance and offshore operations" loading="lazy" />
           <div class="visual-overlay-badge">
-            <span class="visual-badge-title">Global Energy Benchmarks</span>
+            <span class="visual-badge-title">Field Production AI Implementations</span>
             <span class="visual-badge-tag">GLOBAL PROOF</span>
           </div>
         </div>
 
         <div>
           <h2 class="slide-headline">
-            Proven Applications: <span class="highlight-cyan">What Energy Majors Do Today</span>
+            Slide 6 &mdash; <span class="highlight-cyan">Real-World AI Applications</span>
           </h2>
-          <p class="slide-subheadline">
-            AI has moved from the laboratory into 24/7 field production across the world's leading oil companies:
+          <p class="slide-subheadline" style="margin-bottom:12px;">
+            AI in energy has evolved across four primary operational levels with proven technology stacks:
           </p>
 
-          <div style="display:flex; flex-direction:column; gap:9px; margin-bottom:12px;">
+          <div class="grid-2" style="gap:10px; margin-bottom:10px;">
+            <!-- 1. Predictive Maintenance -->
             <div class="glass-panel feature-box">
-              <div class="feature-title">Shell &mdash; Predictive Pump Maintenance</div>
-              <div class="feature-desc">Perdido platform in the Gulf of Mexico spots 70% of pump failures early from vibration and heat trends.</div>
+              <span class="tech-tag cyan">ML + Anomaly Detection</span>
+              <div class="feature-title" style="font-size:14px; margin-bottom:2px;">1. Predictive Maintenance</div>
+              <div class="feature-desc" style="font-size:12px;">AI learns from historical sensor data to detect abnormal patterns and predict potential equipment failures.</div>
+              <div style="font-size:11.5px; color:var(--cyan-primary); font-weight:700; margin-top:3px;">Example: Shell &bull; ~70% of pump disruptions predicted early</div>
             </div>
 
+            <!-- 2. Engineering Knowledge Assistant -->
             <div class="glass-panel feature-box amber">
-              <div class="feature-title">BP &mdash; Automated Well &amp; Drilling Design</div>
-              <div class="feature-desc">Simulates thousands of well trajectory scenarios in Azerbaijan, slashing planning time by up to 90%.</div>
+              <span class="tech-tag amber">LLM + RAG + Vector DB</span>
+              <div class="feature-title" style="font-size:14px; margin-bottom:2px;">2. Knowledge Assistant</div>
+              <div class="feature-desc" style="font-size:12px;">AI searches company documents, reports, manuals, and records before generating verified answers.</div>
+              <div class="flow-chain">
+                <span>Docs</span> <span class="arrow">&rarr;</span> <span class="highlight">RAG</span> <span class="arrow">&rarr;</span> <span>LLM</span> <span class="arrow">&rarr;</span> <span class="highlight">Insight</span>
+              </div>
+              <div style="font-size:11px; color:var(--text-muted); margin-top:2px;">Example: Chevron / Aramco</div>
             </div>
 
-            <div class="glass-panel feature-box">
-              <div class="feature-title">Chevron &mdash; AI Prospecting &amp; Rock Analysis (ApEX)</div>
-              <div class="feature-desc">Analyzes decades of rock logs and seismic archives, finding high-yield prospects in minutes instead of weeks.</div>
-            </div>
-
+            <!-- 3. Production Optimization -->
             <div class="glass-panel feature-box amber">
-              <div class="feature-title">ADNOC &mdash; Autonomous Gas Lift Control (RoboWell)</div>
-              <div class="feature-desc">AI autonomously regulates offshore gas lift injection, achieving a 30% boost in gas efficiency.</div>
+              <span class="tech-tag purple">RL + Optimization</span>
+              <div class="feature-title" style="font-size:14px; margin-bottom:2px;">3. Production Optimization</div>
+              <div class="feature-desc" style="font-size:12px;">AI learns how operating conditions affect output and finds optimal operating strategies.</div>
+              <div class="flow-chain">
+                <span>Data</span> <span class="arrow">&rarr;</span> <span class="highlight">AI</span> <span class="arrow">&rarr;</span> <span>Optimization</span> <span class="arrow">&rarr;</span> <span class="highlight">Better Ops</span>
+              </div>
+              <div style="font-size:11px; color:var(--text-muted); margin-top:2px;">Example: Aramco Fadhili Gas Plant</div>
+            </div>
+
+            <!-- 4. Autonomous Operations -->
+            <div class="glass-panel feature-box success">
+              <span class="tech-tag green">AI Agents + Control</span>
+              <div class="feature-title" style="font-size:14px; margin-bottom:2px;">4. Autonomous Operations</div>
+              <div class="feature-desc" style="font-size:12px;">AI continuously analyzes live data and executes actions within predefined safety limits.</div>
+              <div class="flow-chain">
+                <span>Sensors</span> <span class="arrow">&rarr;</span> <span class="highlight">AI</span> <span class="arrow">&rarr;</span> <span>Decision</span> <span class="arrow">&rarr;</span> <span class="highlight">Action</span>
+              </div>
+              <div style="font-size:11.5px; color:var(--success); font-weight:700; margin-top:2px;">Example: ADNOC RoboWell &bull; 30% Gas-Lift Boost</div>
             </div>
           </div>
 
-          <div class="glass-panel" style="padding:10px 16px; border-left:4px solid var(--cyan-primary); background:rgba(0,210,230,0.06);">
-            <div style="font-size:13px; font-weight:700; color:var(--text-main);">
-              🌍 <strong>The Logical Step:</strong> If global majors prove AI works in maintenance, gas lift, and geology &mdash; <em>how do we apply this directly to mature assets in Egypt?</em>
-            </div>
+          <!-- Footer Takeaway -->
+          <div class="glass-panel" style="padding:8px 14px; border-left:4px solid var(--cyan-primary); background:rgba(0,210,230,0.06); text-align:center;">
+            <span style="font-family:var(--font-mono); font-size:12px; font-weight:700; color:var(--text-main);">
+              AI Evolution: <strong>Prediction &rarr; Understanding &rarr; Optimization &rarr; Action</strong>
+            </span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SLIDE 07: LOCAL GUPCO ASSET CASE STUDY ==================== -->
+    <!-- ==================== SLIDE 07: AI OPPORTUNITIES FOR GUPCO ==================== -->
     <section class="slide" data-slide="7" id="slide-7">
       <div class="slide-header-meta">
-        <span class="slide-tag">MODULE 07 // EGYPTIAN APPLICATION</span>
-        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">GUPCO & GULF OF SUEZ MATURE ASSETS</span>
+        <span class="slide-tag">MODULE 07 // POTENTIAL IMPLEMENTATION</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">HOW COULD GUPCO IMPLEMENT AI?</span>
       </div>
 
-      <div class="grid-split-45-55">
-        <div class="slide-visual-card">
-          <img src="assets/images/gupco_offshore.jpg" alt="GUPCO offshore platforms in Gulf of Suez" loading="lazy" />
-          <div class="visual-overlay-badge">
-            <span class="visual-badge-title">GUPCO Offshore Infrastructure &bull; Gulf of Suez</span>
-            <span class="visual-badge-tag">MATURE BROWNFIELD</span>
+      <h2 class="slide-headline" style="font-size:clamp(20px, 2.4vw, 30px); margin-bottom:4px;">
+        Slide 7 &mdash; AI Opportunities for GUPCO: <span class="highlight-amber">How Could GUPCO Implement AI?</span>
+      </h2>
+      <p class="slide-subheadline" style="margin-bottom:10px; font-size:13px;">
+        Potential implementation roadmap tailored for mature offshore assets and operations in the Gulf of Suez:
+      </p>
+
+      <!-- 5 Cards Grid -->
+      <div style="display:grid; grid-template-columns: repeat(5, 1fr); gap:10px; margin-bottom:10px;">
+        <!-- 1. Maintenance Copilot -->
+        <div class="glass-panel feature-box">
+          <span class="tech-tag cyan">LLM + RAG</span>
+          <div class="feature-title" style="font-size:13px;">1. Maintenance Copilot</div>
+          <div class="feature-desc" style="font-size:11px;">Connect to manuals, failure reports, inspection logs, and equipment history.</div>
+          <div class="flow-chain" style="font-size:10px; padding:2px 5px;">
+            <span>Q</span> <span class="arrow">&rarr;</span> <span class="highlight">RAG</span> <span class="arrow">&rarr;</span> <span>Answer</span>
           </div>
+          <div style="font-size:10.5px; color:var(--cyan-primary); font-weight:700; margin-top:4px;">Goal: Faster troubleshooting</div>
         </div>
 
-        <div>
-          <h2 class="slide-headline">
-            Local Case Study: <span class="highlight-amber">Real AI Opportunities for GUPCO</span>
-          </h2>
-          <p class="slide-subheadline">
-            GUPCO manages mature offshore assets in the Gulf of Suez. Decades of rich operational data make AI the ideal tool for 4 high-value use cases:
-          </p>
-
-          <div class="grid-2" style="margin-bottom:12px;">
-            <div class="glass-panel feature-box">
-              <div class="feature-title">1. Well Integrity Risk Scoring</div>
-              <div class="feature-desc">ML analyzes wellhead pressures and annulus buildup across artificial lift wells to rank risk (Low/Med/High) &mdash; fixing risky wells before leaks occur.</div>
-            </div>
-
-            <div class="glass-panel feature-box amber">
-              <div class="feature-title">2. Gas Lift Allocation Engine</div>
-              <div class="feature-desc">AI models well response curves to solve: <em>"How to distribute limited injection gas across wells to maximize total oil (BOPD) at lowest gas cost?"</em></div>
-            </div>
-
-            <div class="glass-panel feature-box">
-              <div class="feature-title">3. Aging Subsea Line Protection</div>
-              <div class="feature-desc">AI monitors acoustic vibration and pressure telemetry to detect corrosion thinning and micro-leaks in aging pipelines before emergency shutdowns.</div>
-            </div>
-
-            <div class="glass-panel feature-box amber">
-              <div class="feature-title">4. Finding Overlooked Infill Oil</div>
-              <div class="feature-desc">Deep learning re-interprets historical 3D seismic and legacy well logs to pinpoint bypassed oil pockets in mature Gulf of Suez reservoirs.</div>
-            </div>
+        <!-- 2. Predictive Maintenance -->
+        <div class="glass-panel feature-box">
+          <span class="tech-tag cyan">Time-Series ML</span>
+          <div class="feature-title" style="font-size:13px;">2. Predictive Maintenance</div>
+          <div class="feature-desc" style="font-size:11px;">Use pressure, temp, vibration &amp; flow to detect abnormal behavior early.</div>
+          <div class="flow-chain" style="font-size:10px; padding:2px 5px;">
+            <span>Sensors</span> <span class="arrow">&rarr;</span> <span class="highlight">Risk Score</span>
           </div>
+          <div style="font-size:10.5px; color:var(--cyan-primary); font-weight:700; margin-top:4px;">Goal: Cut unplanned downtime</div>
+        </div>
 
-          <div class="glass-panel" style="padding:10px 16px; border-left:4px solid var(--amber-primary); background:rgba(245,166,35,0.06);">
-            <div style="font-size:12.5px; font-weight:700; color:var(--text-main);">
-              🇪🇬 <strong>Field Realism:</strong> Builds upon validated machine learning research conducted on real GUPCO datasets to maximize barrel recovery safely.
-            </div>
+        <!-- 3. Gas Lift Optimization -->
+        <div class="glass-panel feature-box amber">
+          <span class="tech-tag amber">ML + Optimization</span>
+          <div class="feature-title" style="font-size:13px;">3. Gas Lift Optimization</div>
+          <div class="feature-desc" style="font-size:11px;">Learn well responses to identify best allocation of limited gas supplies.</div>
+          <div class="flow-chain" style="font-size:10px; padding:2px 5px;">
+            <span>Data</span> <span class="arrow">&rarr;</span> <span class="highlight">Allocation</span>
+          </div>
+          <div style="font-size:10.5px; color:var(--amber-primary); font-weight:700; margin-top:4px;">Goal: More oil with less gas</div>
+        </div>
+
+        <!-- 4. AI-Assisted Simulation -->
+        <div class="glass-panel feature-box amber">
+          <span class="tech-tag purple">LLM + Agent + MCP</span>
+          <div class="feature-title" style="font-size:13px;">4. AI Simulation</div>
+          <div class="feature-desc" style="font-size:11px;">AI Agent interacts with simulation tools, runs scenarios, and reports best options.</div>
+          <div class="flow-chain" style="font-size:10px; padding:2px 5px;">
+            <span>Agent</span> <span class="arrow">&rarr;</span> <span class="highlight">MCP Tool</span>
+          </div>
+          <div style="font-size:10.5px; color:#c084fc; font-weight:700; margin-top:4px;">Goal: Rapid scenario testing</div>
+        </div>
+
+        <!-- 5. Seismic & Reservoir Analysis -->
+        <div class="glass-panel feature-box success">
+          <span class="tech-tag green">Deep Learning</span>
+          <div class="feature-title" style="font-size:13px;">5. Seismic &amp; Reservoir</div>
+          <div class="feature-desc" style="font-size:11px;">Analyze seismic records and well logs to identify complex subsurface patterns.</div>
+          <div class="flow-chain" style="font-size:10px; padding:2px 5px;">
+            <span>Seismic</span> <span class="arrow">&rarr;</span> <span class="highlight">Insights</span>
+          </div>
+          <div style="font-size:10.5px; color:var(--success); font-weight:700; margin-top:4px;">Goal: Better characterization</div>
+        </div>
+      </div>
+
+      <!-- Small Technical Box at Bottom -->
+      <div class="glass-panel" style="padding:8px 14px; background:rgba(6, 14, 18, 0.92); border:1px solid var(--border-strong);">
+        <div style="font-family:var(--font-mono); font-size:11px; font-weight:800; color:var(--amber-primary); margin-bottom:4px; letter-spacing:0.5px;">
+          ⚡ KEY AI TECHNOLOGIES EXPLAINED
+        </div>
+        <div class="tech-defs-grid">
+          <div class="tech-def-item">
+            <span class="tech-def-term">RAG</span>
+            <span class="tech-def-desc">Retrieves verified company knowledge before generating an answer.</span>
+          </div>
+          <div class="tech-def-item">
+            <span class="tech-def-term">MCP</span>
+            <span class="tech-def-desc">Standardized protocol connecting AI to external engineering tools.</span>
+          </div>
+          <div class="tech-def-item">
+            <span class="tech-def-term">AI Agent</span>
+            <span class="tech-def-desc">Autonomous AI that plans and executes multi-step goals.</span>
+          </div>
+          <div class="tech-def-item">
+            <span class="tech-def-term">Digital Twin</span>
+            <span class="tech-def-desc">Virtual asset replica to test scenarios without field risk.</span>
+          </div>
+          <div class="tech-def-item">
+            <span class="tech-def-term">Reinforcement Learning</span>
+            <span class="tech-def-desc">AI learns optimal operating actions through continuous feedback.</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SLIDE 08 (NEW 8): TECHNICAL HURDLES & OLD SYSTEMS ==================== -->
+    <!-- ==================== SLIDE 08: OLD SYSTEM VS. NEW SYSTEM (AI) ==================== -->
     <section class="slide" data-slide="8" id="slide-8">
       <div class="slide-header-meta">
-        <span class="slide-tag">MODULE 08 // TECHNICAL BARRIERS</span>
-        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">LEGACY SYSTEMS & DATA HURDLES</span>
+        <span class="slide-tag">MODULE 08 // TECHNICAL COMPARISON</span>
+        <span style="font-size:13px; color:var(--text-muted); font-family:var(--font-mono);">OLD INFRASTRUCTURE VS. MODERN AI</span>
       </div>
 
-      <div class="grid-split-55-45">
-        <div>
-          <h2 class="slide-headline">
-            Technical Hurdles: <span class="highlight-amber">Dealing with Old Systems &amp; Data</span>
-          </h2>
-          <p class="slide-subheadline">
-            The biggest blocker to using AI is not the math — it is connecting to old equipment built decades ago.
-          </p>
+      <h2 class="slide-headline">
+        Technical Hurdles: <span class="highlight-amber">Old Systems vs. New System (AI)</span>
+      </h2>
+      <p class="slide-subheadline" style="margin-bottom:12px;">
+        The biggest blocker to scaling isn't the AI math &mdash; it is bridging decades of accumulated legacy infrastructure.
+      </p>
 
-          <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:12px;">
-            <div class="glass-panel feature-box">
-              <div class="feature-title">
-                <span class="stat-tag-badge">73%</span> Outdated 1990s SCADA Systems
-              </div>
-              <div class="feature-desc">Older control rooms and software use outdated data formats that cannot easily talk to modern AI tools.</div>
+      <div class="grid-split-55-45" style="margin-bottom:12px;">
+        <!-- Dual Comparison Cards -->
+        <div class="grid-2" style="gap:12px;">
+          <!-- Old System Disadvantages -->
+          <div class="comparison-card danger">
+            <div style="font-family:var(--font-heading); font-size:13.5px; font-weight:800; color:var(--danger); display:flex; align-items:center; gap:6px;">
+              <span>⚠️ Old System &mdash; Disadvantages:</span>
             </div>
-
-            <div class="glass-panel feature-box amber">
-              <div class="feature-title">
-                <span class="stat-tag-badge">39%</span> Incompatible Hardware
-              </div>
-              <div class="feature-desc">Of companies struggle to connect older field devices that were never built for live data streaming.</div>
-            </div>
-
-            <div class="glass-panel feature-box">
-              <div class="feature-title">Scattered &amp; Messy Data Silos</div>
-              <div class="feature-desc">Valuable drilling history and logs sit trapped in isolated spreadsheets, PDFs, and paper archives.</div>
-            </div>
+            <ul class="comp-list danger">
+              <li>Slow data processing</li>
+              <li>Incompatible with modern AI tools</li>
+              <li>No real-time monitoring</li>
+              <li>Hard and costly to maintain</li>
+              <li>Weak cybersecurity</li>
+              <li>Data scattered across paper, Excel, and PDFs</li>
+            </ul>
           </div>
 
-          <div class="glass-panel" style="padding:12px 16px; border-left:4px solid var(--cyan-primary); background:rgba(0,210,230,0.06);">
-            <div style="font-size:13.5px; font-weight:700; color:var(--text-main);">
-              🔧 <strong>The Practical Fix (Middleware Bridge):</strong> You don't need to replace old systems — build a simple software bridge (middleware) to connect old tools to AI safely.
+          <!-- New System Advantages -->
+          <div class="comparison-card success">
+            <div style="font-family:var(--font-heading); font-size:13.5px; font-weight:800; color:var(--success); display:flex; align-items:center; gap:6px;">
+              <span>⚡ New System (AI) &mdash; Advantages:</span>
             </div>
+            <ul class="comp-list success">
+              <li>Predicts equipment failure before it happens</li>
+              <li>Analyzes large data fast</li>
+              <li>Reduces costs by cutting downtime</li>
+              <li>Enables data-driven decisions</li>
+              <li>Provides 24/7 continuous monitoring</li>
+              <li>Unifies siloed field knowledge</li>
+            </ul>
           </div>
         </div>
 
         <div class="slide-visual-card">
           <img src="assets/images/subsurface_seismic.jpg" alt="Legacy systems and data integration" loading="lazy" />
           <div class="visual-overlay-badge">
-            <span class="visual-badge-title">Software Bridges &amp; Data Integration</span>
+            <span class="visual-badge-title">Bridging Old &amp; New Systems</span>
             <span class="visual-badge-tag">MIDDLEWARE FIX</span>
           </div>
+        </div>
+      </div>
+
+      <!-- The Practical Middleware Fix Banner -->
+      <div class="glass-panel" style="padding:10px 18px; border-left:4px solid var(--cyan-primary); background:rgba(0,210,230,0.06); display:flex; align-items:center; justify-content:space-between; gap:16px;">
+        <div>
+          <span style="font-family:var(--font-heading); font-size:13.5px; font-weight:800; color:var(--cyan-primary);">
+            🔧 The Practical Client Fix: Middleware Bridge
+          </span>
+          <span style="font-size:12.5px; color:var(--text-muted); margin-left:8px;">
+            Not a full rip-and-replace &mdash; a lightweight middleware layer plus phased integration bridges legacy SCADA/ERP with modern AI safely.
+          </span>
+        </div>
+        <div style="display:flex; gap:8px; flex-shrink:0;">
+          <span class="stat-tag-badge">73% Legacy SCADA</span>
+          <span class="stat-tag-badge">39% Incompatible HW</span>
         </div>
       </div>
     </section>
@@ -793,6 +882,6 @@
   </div>
 
   <!-- Scripts -->
-  <script src="app.js?v=2.1"></script>
+  <script src="app.js?v=2.2"></script>
 </body>
 </html>
